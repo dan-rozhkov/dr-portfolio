@@ -1,4 +1,20 @@
 {
+  "Aibidia": {
+    "src": "/images/jobs/logos/aibidia.webp",
+    "ratio": 4.21
+  },
+  "Anima": {
+    "src": "/images/jobs/logos/anima.webp",
+    "ratio": 3.9
+  },
+  "Array Labs": {
+    "src": "/images/jobs/logos/array-labs.webp",
+    "ratio": 3.53
+  },
+  "Ashby": {
+    "src": "/images/jobs/logos/ashby.webp",
+    "ratio": 3.06
+  },
   "atomGTM": {
     "src": "/images/jobs/logos/atomgtm.webp",
     "ratio": 3.42
@@ -7,13 +23,33 @@
     "src": "/images/jobs/logos/baseten.svg",
     "ratio": 5.32
   },
+  "BLP": {
+    "src": "/images/jobs/logos/blp.webp",
+    "ratio": 3.09
+  },
+  "Braintrust": {
+    "src": "/images/jobs/logos/braintrust.webp",
+    "ratio": 6.36
+  },
   "bunny.net": {
     "src": "/images/jobs/logos/bunny.svg",
     "ratio": 3.47
   },
+  "Carbonfact": {
+    "src": "/images/jobs/logos/carbonfact.webp",
+    "ratio": 9.8
+  },
   "ChatPlace": {
     "src": "/images/jobs/logos/chatplace.svg",
     "ratio": 12.53
+  },
+  "Clay Labs": {
+    "src": "/images/jobs/logos/clay-labs.webp",
+    "ratio": 3.1
+  },
+  "Clera": {
+    "src": "/images/jobs/logos/clera.webp",
+    "ratio": 3.99
   },
   "ClickHouse": {
     "src": "/images/jobs/logos/clickhouse.svg",
@@ -23,9 +59,21 @@
     "src": "/images/jobs/logos/cognition.svg",
     "ratio": 0.87
   },
+  "CoinTracker": {
+    "src": "/images/jobs/logos/cointracker.webp",
+    "ratio": 7.27
+  },
   "Collinear AI": {
     "src": "/images/jobs/logos/collinear-ai.svg",
     "ratio": 6.3
+  },
+  "Conversion": {
+    "src": "/images/jobs/logos/conversion.webp",
+    "ratio": 5.85
+  },
+  "Corporate Tools": {
+    "src": "/images/jobs/logos/corporate-tools.webp",
+    "ratio": 7.5
   },
   "Cracken": {
     "src": "/images/jobs/logos/cracken.svg",
@@ -47,6 +95,26 @@
     "src": "/images/jobs/logos/fireworks.svg",
     "ratio": 2.15
   },
+  "FlowGen Labs": {
+    "src": "/images/jobs/logos/flowgen-labs.webp",
+    "ratio": 10.43
+  },
+  "Formula": {
+    "src": "/images/jobs/logos/formula.webp",
+    "ratio": 4.46
+  },
+  "Forus": {
+    "src": "/images/jobs/logos/forus.webp",
+    "ratio": 3.69
+  },
+  "G2": {
+    "src": "/images/jobs/logos/g2.webp",
+    "ratio": 0.97
+  },
+  "GC AI": {
+    "src": "/images/jobs/logos/gc-ai.webp",
+    "ratio": 4.16
+  },
   "Gorgias": {
     "src": "/images/jobs/logos/gorgias.svg",
     "ratio": 3.84
@@ -55,37 +123,81 @@
     "src": "/images/jobs/logos/granola.svg",
     "ratio": 4.66
   },
+  "Halter": {
+    "src": "/images/jobs/logos/halter.webp",
+    "ratio": 3.93
+  },
   "HUD": {
     "src": "/images/jobs/logos/hud.svg",
     "ratio": 2.22
+  },
+  "incident.io": {
+    "src": "/images/jobs/logos/incident-io.webp",
+    "ratio": 4.07
   },
   "JetBrains": {
     "src": "/images/jobs/logos/jetbrains.svg",
     "ratio": 4.66
   },
+  "Kernel": {
+    "src": "/images/jobs/logos/kernel.webp",
+    "ratio": 4.17
+  },
   "Koyfin": {
     "src": "/images/jobs/logos/koyfin.svg",
     "ratio": 3.47
+  },
+  "Kubermatic": {
+    "src": "/images/jobs/logos/kubermatic.webp",
+    "ratio": 5.65
   },
   "Langdock": {
     "src": "/images/jobs/logos/langdock.svg",
     "ratio": 5.06
   },
+  "lemlist": {
+    "src": "/images/jobs/logos/lemlist.webp",
+    "ratio": 4.03
+  },
+  "Lendable": {
+    "src": "/images/jobs/logos/lendable.webp",
+    "ratio": 4.44
+  },
   "Linear": {
     "src": "/images/jobs/logos/linear.svg",
-    "ratio": 4.0
+    "ratio": 4
+  },
+  "Listen Labs (Pear VC)": {
+    "src": "/images/jobs/logos/listen-labs.webp",
+    "ratio": 4.21
+  },
+  "Magic": {
+    "src": "/images/jobs/logos/magic.webp",
+    "ratio": 3.45
   },
   "Maple": {
     "src": "/images/jobs/logos/maple.svg",
     "ratio": 3.57
   },
+  "Melotech": {
+    "src": "/images/jobs/logos/melotech.webp",
+    "ratio": 5
+  },
   "Modal": {
     "src": "/images/jobs/logos/modal.svg",
     "ratio": 1.92
   },
+  "Multiverse": {
+    "src": "/images/jobs/logos/multiverse.webp",
+    "ratio": 6
+  },
   "Nebius": {
     "src": "/images/jobs/logos/nebius.svg",
     "ratio": 6.48
+  },
+  "Nexcade AI": {
+    "src": "/images/jobs/logos/nexcade-ai.webp",
+    "ratio": 4.9
   },
   "Nord Security": {
     "src": "/images/jobs/logos/nord-security.svg",
@@ -94,6 +206,10 @@
   "Numeric": {
     "src": "/images/jobs/logos/numeric.svg",
     "ratio": 0.99
+  },
+  "Olympus": {
+    "src": "/images/jobs/logos/olympus.webp",
+    "ratio": 5.28
   },
   "OpenAI": {
     "src": "/images/jobs/logos/openai.svg",
@@ -111,6 +227,14 @@
     "src": "/images/jobs/logos/oyster.svg",
     "ratio": 3.8
   },
+  "Pantograph": {
+    "src": "/images/jobs/logos/pantograph.webp",
+    "ratio": 5.52
+  },
+  "Perimeter Compute": {
+    "src": "/images/jobs/logos/perimeter-compute.webp",
+    "ratio": 3.61
+  },
   "Pigment": {
     "src": "/images/jobs/logos/pigment.svg",
     "ratio": 6.92
@@ -119,17 +243,37 @@
     "src": "/images/jobs/logos/plurio.svg",
     "ratio": 3.93
   },
+  "Pogo Technologies": {
+    "src": "/images/jobs/logos/pogo-technologies.webp",
+    "ratio": 2.06
+  },
   "PostHog": {
     "src": "/images/jobs/logos/posthog.svg",
     "ratio": 1.85
+  },
+  "Recall": {
+    "src": "/images/jobs/logos/recall.webp",
+    "ratio": 4.44
+  },
+  "Reign": {
+    "src": "/images/jobs/logos/reign.webp",
+    "ratio": 5.58
   },
   "Restream": {
     "src": "/images/jobs/logos/restream.svg",
     "ratio": 5.08
   },
+  "Runway": {
+    "src": "/images/jobs/logos/runway.webp",
+    "ratio": 4.44
+  },
   "SageOx": {
     "src": "/images/jobs/logos/sageox.webp",
     "ratio": 3.88
+  },
+  "Samba": {
+    "src": "/images/jobs/logos/samba-tv.webp",
+    "ratio": 1.23
   },
   "Samba TV": {
     "src": "/images/jobs/logos/samba-tv.webp",
@@ -139,6 +283,22 @@
     "src": "/images/jobs/logos/sanity.svg",
     "ratio": 1.24
   },
+  "Spruce": {
+    "src": "/images/jobs/logos/spruce.webp",
+    "ratio": 4.8
+  },
+  "STRATOS Technologies": {
+    "src": "/images/jobs/logos/stratos-technologies.webp",
+    "ratio": 7.16
+  },
+  "Stuut": {
+    "src": "/images/jobs/logos/stuut.webp",
+    "ratio": 2.4
+  },
+  "Sweed": {
+    "src": "/images/jobs/logos/sweed.webp",
+    "ratio": 5.33
+  },
   "Temper": {
     "src": "/images/jobs/logos/temper.webp",
     "ratio": 4.6
@@ -146,6 +306,14 @@
   "Tendos.ai": {
     "src": "/images/jobs/logos/tendos.svg",
     "ratio": 3.72
+  },
+  "tldraw": {
+    "src": "/images/jobs/logos/tldraw.webp",
+    "ratio": 3.93
+  },
+  "Turquoise Health": {
+    "src": "/images/jobs/logos/turquoise-health.webp",
+    "ratio": 4.1
   },
   "Uniti AI": {
     "src": "/images/jobs/logos/uniti-ai.svg",
@@ -155,12 +323,24 @@
     "src": "/images/jobs/logos/viktor.svg",
     "ratio": 5.84
   },
+  "Warp": {
+    "src": "/images/jobs/logos/warp.webp",
+    "ratio": 3.51
+  },
   "Watershed": {
     "src": "/images/jobs/logos/watershed.svg",
     "ratio": 4.83
   },
+  "Way": {
+    "src": "/images/jobs/logos/way.webp",
+    "ratio": 3.37
+  },
   "Workyard": {
     "src": "/images/jobs/logos/workyard.svg",
     "ratio": 9.14
+  },
+  "WRITER": {
+    "src": "/images/jobs/logos/writer.webp",
+    "ratio": 3.09
   }
 }
