@@ -35,6 +35,9 @@ export const CASE_CATEGORY: Record<string, Category> = {
 
 const YEARS = /^\d{4}(?:\s*[-–]\s*\d{4})?$/;
 
+/** First on the Cases page (and so first among the home cards). Keep it apart from HOME_PINNED. */
+export const TOP_PINNED = ["case:bank-of-cyprus"];
+
 export function getEntries(lang: Lang = "en"): CaseEntry[] {
   const posts: CaseEntry[] = getPosts().map((p) => ({
     key: `post:${p.slug}`,
@@ -69,11 +72,14 @@ export function getEntries(lang: Lang = "en"): CaseEntry[] {
   });
 
   // Stable sort keeps the source order for equal keys.
-  return [...posts, ...cases].sort((a, b) => (a.sortKey < b.sortKey ? 1 : a.sortKey > b.sortKey ? -1 : 0));
+  const sorted = [...posts, ...cases].sort((a, b) => (a.sortKey < b.sortKey ? 1 : a.sortKey > b.sortKey ? -1 : 0));
+  // Cases page: these go first, whatever their dates.
+  const top = TOP_PINNED.map((k) => sorted.find((e) => e.key === k)).filter((e): e is CaseEntry => !!e);
+  return [...top, ...sorted.filter((e) => !top.includes(e))];
 }
 
 /** Always on the home page, in the last slots and in this order, whatever their dates. */
-const HOME_PINNED = ["case:caldera", "case:clearscale-msp"];
+export const HOME_PINNED = ["case:caldera", "case:clearscale-msp"];
 
 /** The home page cards: the newest entries, ending with the pinned ones. */
 export function homeEntries(entries: CaseEntry[], limit: number): CaseEntry[] {

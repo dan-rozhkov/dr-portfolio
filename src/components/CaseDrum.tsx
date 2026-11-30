@@ -24,6 +24,15 @@ type DrumCase = {
 
 const CASES: DrumCase[] = [
   {
+    title: "Bank of Cyprus",
+    href: caseLink("bank-of-cyprus"),
+    // the case card's logo animation (.work/boc/anim/anim.py, W=1728 H=1080); icon at 52% of the height
+    video: "images/hero/boc-logo.mp4",
+    poster: "images/hero/boc-logo.webp",
+    // native 2:3 render (EMB=0.5 ICON=0.46): the reference ribbons cut from the centre, not stretched
+    portrait: { video: "images/hero/boc-logo-portrait.mp4", poster: "images/hero/boc-logo-portrait.webp" },
+  },
+  {
     title: "Liquid Glass",
     href: postLink("liquid-glass"),
     // the Spline-style trio over tulips (.work/glass-spline/final): toolbar over the tulip video, picker lens, glass bolt
@@ -39,15 +48,6 @@ const CASES: DrumCase[] = [
     poster: "images/hero/caldera-logo.webp",
     // the wordmark is wider than a phone's crop: same video, fitted to the width over its own blur
     portrait: { video: "images/hero/caldera-logo-portrait.mp4", poster: "images/hero/caldera-logo-portrait.webp" },
-  },
-  {
-    title: "Bank of Cyprus",
-    href: caseLink("bank-of-cyprus"),
-    // the case card's logo animation (.work/boc/anim/anim.py, W=1728 H=1080); icon at 52% of the height
-    video: "images/hero/boc-logo.mp4",
-    poster: "images/hero/boc-logo.webp",
-    // native 2:3 render (EMB=0.5 ICON=0.46): the reference ribbons cut from the centre, not stretched
-    portrait: { video: "images/hero/boc-logo-portrait.mp4", poster: "images/hero/boc-logo-portrait.webp" },
   },
   { title: "Qure", href: postLink("qure"), video: "images/hero/qure-full.mp4", poster: "images/hero/qure-full.webp" },
   {

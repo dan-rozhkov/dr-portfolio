@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { getCases } from "../data/portfolio";
 import { getPosts } from "./posts";
-import { CASE_CATEGORY, getEntries, homeEntries } from "./entries";
+import { CASE_CATEGORY, getEntries, homeEntries, TOP_PINNED, HOME_PINNED } from "./entries";
 
 describe("getEntries", () => {
   const entries = getEntries("en");
@@ -12,7 +12,8 @@ describe("getEntries", () => {
   });
 
   it("puts the newest first and links posts to /cases, case studies to /case", () => {
-    const keys = entries.map((e) => e.sortKey);
+    expect(entries[0].key).toBe("case:bank-of-cyprus"); // pinned to the top
+    const keys = entries.slice(1).map((e) => e.sortKey);
     expect(keys).toEqual([...keys].sort().reverse());
     expect(entries.find((e) => e.key.startsWith("post:"))?.href).toMatch(/\/en\/cases\/[\w-]+\/$/);
     expect(entries.find((e) => e.key === "case:openprovider")).toMatchObject({
@@ -31,6 +32,10 @@ describe("getEntries", () => {
 });
 
 describe("homeEntries", () => {
+  it("never pins one case both first and last", () => {
+    expect(TOP_PINNED.filter((k) => HOME_PINNED.includes(k))).toEqual([]);
+  });
+
   it("ends with the pinned cases, Caldera then Clearscale, and keeps the limit", () => {
     const home = homeEntries(getEntries(), 4);
     expect(home).toHaveLength(4);

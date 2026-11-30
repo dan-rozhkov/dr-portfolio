@@ -94,23 +94,6 @@ export const hero: Hero = {
 
 export const cases: CaseSummary[] = [
   {
-    id: "caldera",
-    title: "Caldera AI",
-    description: [
-      "Sber India's banking app for Indian and Russian companies that trade with each other: payments in rupees and rubles, approvals, cash flow, and an AI agent that answers in plain language.",
-      "I led the product design end to end, from payment and approval flows to the desktop and mobile apps and the agent.",
-    ],
-    meta: [
-      ["Years", "2025-2026"],
-      ["Role", "Lead Product Designer"],
-      ["Scope", "Corporate Banking, AI Agent, Desktop & Mobile"],
-      ["Output", "Desktop and mobile apps, approval flows, AI agent"],
-    ],
-    visual: "ai",
-    preview: { src: "images/sber-india-proto/caldera-cover.webp", alt: "Caldera AI logo" },
-    previewVideo: "images/sber-india-proto/caldera-card.mp4",
-  },
-  {
     id: "bank-of-cyprus",
     title: "PAUSE for Bank of Cyprus",
     description: [
@@ -126,6 +109,23 @@ export const cases: CaseSummary[] = [
     visual: "finance",
     preview: { src: "images/boc/boc-cover.webp", alt: "Bank of Cyprus logo as an app icon" },
     previewVideo: "images/boc/boc-card.mp4",
+  },
+  {
+    id: "caldera",
+    title: "Caldera AI",
+    description: [
+      "Sber India's banking app for Indian and Russian companies that trade with each other: payments in rupees and rubles, approvals, cash flow, and an AI agent that answers in plain language.",
+      "I led the product design end to end, from payment and approval flows to the desktop and mobile apps and the agent.",
+    ],
+    meta: [
+      ["Years", "2025-2026"],
+      ["Role", "Lead Product Designer"],
+      ["Scope", "Corporate Banking, AI Agent, Desktop & Mobile"],
+      ["Output", "Desktop and mobile apps, approval flows, AI agent"],
+    ],
+    visual: "ai",
+    preview: { src: "images/sber-india-proto/caldera-cover.webp", alt: "Caldera AI logo" },
+    previewVideo: "images/sber-india-proto/caldera-card.mp4",
   },
   {
     id: "openprovider",
