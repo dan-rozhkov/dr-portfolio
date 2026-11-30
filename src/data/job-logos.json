@@ -203,6 +203,10 @@
     "src": "/images/jobs/logos/nord-security.svg",
     "ratio": 3.56
   },
+  "Notion": {
+    "src": "/images/jobs/logos/notion.webp",
+    "ratio": 0.96
+  },
   "Numeric": {
     "src": "/images/jobs/logos/numeric.svg",
     "ratio": 0.99
