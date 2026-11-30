@@ -27,6 +27,7 @@ export interface CaseEntry {
 /** Cases page category of each home-page case study. */
 export const CASE_CATEGORY: Record<string, Category> = {
   caldera: "ai-tools",
+  "bank-of-cyprus": "product-building",
   openprovider: "product-building",
   "clearscale-msp": "design-engineering",
   seligoai: "design-engineering",

@@ -1,4 +1,12 @@
 {
+  "images/boc/boc-card.mp4": [
+    2170,
+    1356
+  ],
+  "images/boc/boc-logo-anim.mp4": [
+    1920,
+    1200
+  ],
   "images/clearscale/clearscale-card.mp4": [
     2170,
     1356
@@ -18,6 +26,14 @@
   "images/clearscale/clearscale-user-flow.mp4": [
     1920,
     1200
+  ],
+  "images/hero/boc-logo-portrait.mp4": [
+    1080,
+    1620
+  ],
+  "images/hero/boc-logo.mp4": [
+    1728,
+    1080
   ],
   "images/hero/caldera-logo-portrait.mp4": [
     1080,

@@ -111,6 +111,23 @@ export const cases: CaseSummary[] = [
     previewVideo: "images/sber-india-proto/caldera-card.mp4",
   },
   {
+    id: "bank-of-cyprus",
+    title: "PAUSE for Bank of Cyprus",
+    description: [
+      "PAUSE holds a likely scam transfer in the banking app while the money is still in the account. I built it solo in 48 hours at the Bank of Cyprus Fintech Hackathon 7.0.",
+      "I covered the whole product myself: the flows, the interface, the rules engine, the bank sandbox integration and the pitch.",
+    ],
+    meta: [
+      ["Year", "2026"],
+      ["Role", "Designer-Developer · Solo"],
+      ["Scope", "Fintech, Fraud Prevention, Mobile Web App"],
+      ["Output", "Working web app, rules engine, pitch"],
+    ],
+    visual: "finance",
+    preview: { src: "images/boc/boc-cover.webp", alt: "Bank of Cyprus logo as an app icon" },
+    previewVideo: "images/boc/boc-card.mp4",
+  },
+  {
     id: "openprovider",
     title: "Openprovider Reseller Dashboard",
     description: [
@@ -563,6 +580,85 @@ const caseSections: Record<string, CaseSection[]> = {
       text: "SlideSurf launched with real users and a working monetization loop. I covered the full product end-to-end — concept, UX, frontend, backend, prompt architecture, multi-provider LLM integration, and release — and validated that splitting generation into planner and writer was the right product bet.",
     },
   ],
+  "bank-of-cyprus": [
+    {
+      label: "Challenge",
+      kind: "logline",
+      text: "In Cyprus, most fraudulent bank transfers are sent by the victims themselves, after a call from someone posing as their bank.",
+    },
+    {
+      kind: "case",
+      text: "The Central Bank of Cyprus counted 70% of fraudulent credit transfers in the second half of 2025 as authorized by the payer, who had been talked into it. The average stolen transfer was €6,300, against €1,800 across the euro area, and clients carried about 95% of the loss.",
+    },
+    {
+      kind: "case",
+      text: "The bank sees a normal payment with valid authentication. It doesn't see the phone call behind it.",
+    },
+    {
+      kind: "case",
+      text: "The Bank of Cyprus Fintech Hackathon 7.0 gave teams one weekend in Nicosia and the bank's sandbox APIs. I entered solo and built PAUSE: a pause between send and sent.",
+    },
+    {
+      kind: "image",
+      src: "/images/boc/boc-three-chances.webp",
+      alt: "Three PAUSE screens: an incoming call flagged as a number reported for posing as a bank, an €8,000 transfer paused with three reasons, and the trusted person's request with Approve and Don't approve",
+      aspect: "1440 / 900",
+    },
+    {
+      label: "Solution",
+      kind: "logline",
+      text: "PAUSE gives three chances to stop a scam transfer while the money is still in the account: the call, the transfer and a person the client trusts.",
+    },
+    {
+      kind: "subhead",
+      title: "The call",
+      text: "PAUSE flags a number reported for posing as a bank right on the call screen. If a call is on during a transfer, it asks the client to hang up and call the bank from the app.",
+      src: "/images/boc/boc-call.webp",
+      alt: "PAUSE call screen: an incoming call from +357 96 123 418 marked as a suspicious number reported for posing as a bank",
+      aspect: "1440 / 900",
+    },
+    {
+      kind: "subhead",
+      title: "The pause before sending",
+      text: "PAUSE compares the draft with the account's own outgoing history: the amount, how it compares with usual transfers, a payee the client has never paid. It recommends proceed, warn or pause and explains every reason in plain words. It never blocks: the money stays in the account and the client decides.",
+      src: "/images/boc/boc-paused.webp",
+      alt: "PAUSE transfer review: €8,000 paused with three reasons, a large amount, much larger than usual and a new payee, and a button to ask Eleni to check",
+      aspect: "1440 / 900",
+    },
+    {
+      kind: "subhead",
+      title: "A trusted person",
+      text: "The client picks someone in advance. That person sees the amount and the payee, gets one question to ask, “Who asked you to send this money?”, and approves or declines. Even after an approval the client confirms the transfer, so the last decision stays with the account holder.",
+      src: "/images/boc/boc-trusted.webp",
+      alt: "PAUSE trusted person screen: the request “Mum wants to send money to a new payee” for €8,000, a prompt to call her and ask who asked her to send it, and Approve or Don't approve",
+      aspect: "1440 / 900",
+    },
+    {
+      kind: "image",
+      src: "/images/boc/boc-transfer.webp",
+      alt: "PAUSE new transfer screen with €4,800 and two accounts, the review of an €8,000 transfer to a new payee, and a lock-screen notification asking the trusted person to check it",
+      aspect: "1440 / 900",
+    },
+    {
+      label: "Build",
+      kind: "case",
+      text: "PAUSE is an installable web app in React on top of a FastAPI rules engine, with OpenID Connect sign-in and read-only statements from the Bank of Cyprus PSD2 Sandbox. The client can add a few words about the transfer, and Jev from TypeSafe reads them for signs of pressure. Words can only raise the result, never lower it.",
+    },
+    {
+      label: "Outcomes",
+      kind: "outcomes",
+      stats: [
+        ["48 h", "From brief to a working app and pitch"],
+        ["1,049", "Test transfers run through the rules"],
+      ],
+      text: "In one weekend PAUSE went from a brief to a working app on the bank's sandbox and a four-minute pitch. I asked Bank of Cyprus for a sandbox pilot on the first large transfer to a new payee, measured by scam transfers stopped and honest ones held by mistake.",
+    },
+    {
+      kind: "image",
+      src: "/images/boc/boc-logo-anim.mp4",
+      alt: "Bank of Cyprus logo animation: white ribbons sweep across teal and write ΚΟΙΝΟ ΚΥΠΡΙΩΝ, the laurel wreath grows leaf by leaf, the frame shrinks into an app icon and a yellow ribbon lays the band along its bottom",
+    },
+  ],
   "clearscale-msp": [
     {
       label: "Challenge",
@@ -873,6 +969,11 @@ const caseHeroImages: Record<string, HeroImage> = {
   caldera: {
     src: "/images/sber-india-proto/caldera-hero.webp",
     alt: "Caldera AI logo",
+    bleed: true,
+  },
+  "bank-of-cyprus": {
+    src: "/images/boc/boc-cover.webp",
+    alt: "Bank of Cyprus logo as an app icon",
     bleed: true,
   },
   openprovider: {
