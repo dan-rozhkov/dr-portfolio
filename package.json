@@ -14,7 +14,8 @@
     "format": "prettier --write .",
     "test": "vitest run",
     "shots": "node scripts/screenshots.mjs",
-    "sync:jobs": "node scripts/jobs/sync.mjs"
+    "sync:jobs": "node scripts/jobs/sync.mjs",
+    "logos:jobs": "node scripts/jobs/logo-metrics.mjs"
   },
   "dependencies": {
     "@vitejs/plugin-react": "^5.0.0",

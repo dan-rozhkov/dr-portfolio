@@ -5,7 +5,18 @@ import { assetUrl } from "../lib/url";
 import { isNew, MODE_LABEL, sinceLabel } from "./filter";
 import type { Job } from "./types";
 
-const LOGOS: Record<string, { src: string; ratio: number }> = logos;
+const LOGOS: Record<string, { src: string; ratio: number; weight?: number; scale?: number }> =
+  logos;
+
+// Logos share one optical size, not one frame: width grows slower than the aspect ratio,
+// so a long wordmark comes out lower than a square mark, and solid logos shrink a little.
+const RATIO_POWER = 0.44;
+const WEIGHT_POWER = 0.3;
+const TYPICAL_WEIGHT = 0.32;
+// Blocky logos (text cut out of a solid plate) measure heavy but read light, so the
+// weight correction stays small; `scale` in job-logos.json fixes what's left by eye.
+const MIN_WEIGHT_FIX = 0.9;
+const MAX_WEIGHT_FIX = 1.2;
 
 // Each half of the strip must outrun a 2560px screen: about 10px per character at --text-lg.
 const STRIP_CHARS = 200;
@@ -14,12 +25,15 @@ const SECONDS_PER_CHAR = 0.16;
 
 const NEW_COPIES = [0, 1, 2, 3, 4, 5];
 
-/** Every logo fills the same frame: wide ones reach its width, compact ones its height. */
+/** Every logo covers about the same visual area, whatever its shape and weight. */
 function Logo({ company }: { company: string }) {
   const logo = LOGOS[company];
   // A company fresh from the radar has no logo file yet.
   if (!logo) return <span className="jobs-logo-name">{company}</span>;
-  const style = { "--logo-ratio": logo.ratio, aspectRatio: logo.ratio } as CSSProperties;
+  const weightFix = (TYPICAL_WEIGHT / (logo.weight ?? TYPICAL_WEIGHT)) ** WEIGHT_POWER;
+  const weight = Math.min(MAX_WEIGHT_FIX, Math.max(MIN_WEIGHT_FIX, weightFix));
+  const width = (logo.ratio ** RATIO_POWER * weight * (logo.scale ?? 1)).toFixed(3);
+  const style = { "--logo-w": width, aspectRatio: logo.ratio } as CSSProperties;
   return <img className="jobs-logo" src={assetUrl(logo.src)} alt="" loading="lazy" style={style} />;
 }
 
@@ -49,7 +63,9 @@ function NewStamp() {
 function TagStrip({ tags }: { tags: string[] }) {
   const groupChars = tags.reduce((sum, t) => sum + t.length + SEPARATOR_CHARS, 0);
   const repeats = Math.ceil(STRIP_CHARS / groupChars);
-  const style = { "--strip-time": `${Math.round(repeats * groupChars * SECONDS_PER_CHAR)}s` } as CSSProperties;
+  const style = {
+    "--strip-time": `${Math.round(repeats * groupChars * SECONDS_PER_CHAR)}s`,
+  } as CSSProperties;
   return (
     <div className="jobs-strip" style={style}>
       <div className="jobs-strip-track">

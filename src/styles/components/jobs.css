@@ -126,11 +126,12 @@
 }
 
 .jobs-logo {
-  --logo-frame-w: 120px;
-  --logo-frame-h: 34px;
+  /* Width of a square logo of typical weight; --logo-w scales it per logo (JobCard). */
+  --logo-base: 46px;
+  --logo-max-w: 190px;
 
   display: block;
-  width: min(var(--logo-frame-w), calc(var(--logo-frame-h) * var(--logo-ratio)));
+  width: min(var(--logo-max-w), calc(var(--logo-base) * var(--logo-w)));
   height: auto;
 }
 
@@ -266,8 +267,8 @@
   }
 
   .jobs-logo {
-    --logo-frame-w: 104px;
-    --logo-frame-h: 30px;
+    --logo-base: 40px;
+    --logo-max-w: 165px;
   }
 
   .jobs-stamp {
