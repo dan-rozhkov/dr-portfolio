@@ -363,63 +363,63 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       label: "Challenge",
       kind: "logline",
-      text: "AI agents generate interface code without seeing the page they changed. The feedback loop breaks exactly where visual quality matters most — on the running screen.",
+      text: "AI agents write interface code without seeing the page they change, and visual work suffers most from that blind spot.",
     },
     {
       kind: "case",
-      text: "Designers and frontend engineers were stuck in a triangle: write a prompt, wait for a diff, refresh the browser, screenshot the result, paste it back to the agent. Every loop lost minutes and context. Teams either gave up on AI for visual work or shipped UI that was almost right but never quite tuned.",
+      text: "A designer asks Claude Code to fix a card. The agent sends a diff, the designer refreshes the browser, takes a screenshot and pastes it back with a note on what is still off. Each round takes minutes, and by the third one the agent has lost half the context.",
     },
     {
       kind: "case",
-      text: "Live Studio started from that gap. I wanted an agent to work on the same running interface a person sees: select an element, inspect styles, edit copy or attributes, push structured changes back to source code, and stay inside the design system the whole time.",
+      text: "I wanted the agent to work on the same running page the person sees: pick an element, read its styles, change the copy or a value, and write the change back to the right file inside the design system.",
     },
     { kind: "image", aspect: "3840 / 1579" },
     {
       label: "Solution",
       kind: "logline",
-      text: "I built an open-source editor that injects into a live app and talks to AI agents through MCP.",
+      text: "I built Live Studio, an open-source editor that runs inside a live app and talks to AI agents over MCP.",
     },
     {
       kind: "case",
-      text: "The product had to feel like browser devtools, behave like a design tool, and speak the agent's language as a protocol. I designed all three layers as one product so teams could install it in minutes and trust it on production codebases.",
+      text: "It had to inspect like browser devtools, edit like a design tool and speak to the agent in a protocol it understands. I designed the three layers together so a team could install it in minutes on a real codebase.",
     },
     {
       kind: "subhead",
       title: "Running app as the canvas",
-      text: "Developers add one import to React, Vue, Next.js, or Nuxt. The editor runs inside a Shadow DOM, so app styles and scripts cannot leak into the panel and the panel cannot break the app.",
+      text: "You add one import to a React, Vue, Next.js or Nuxt app. The editor lives in a Shadow DOM, so the app's styles can't reach the panel and the panel can't break the app.",
     },
     {
       kind: "subhead",
       title: "MCP bridge for agent work",
-      text: "A WebSocket bridge connects the editor panel to an MCP server. Style, text, attribute, delete, duplicate, and token edits stream as structured events for Claude Code, Cursor, or any MCP agent — no provider lock-in.",
+      text: "A WebSocket bridge connects the panel to an MCP server. Style, text, attribute, token, delete and duplicate edits reach Claude Code, Cursor or any other MCP agent as structured events.",
     },
     {
       kind: "subhead",
       title: "Source-aware edits",
-      text: "A Vite `reactTracer` plugin injects file and line metadata into elements. When a user edits the page, the agent opens the exact component instead of guessing — turning visual edits into clean, scoped PRs.",
+      text: "A Vite plugin, `reactTracer`, tags each element with its file and line. When you change something on the page, the agent opens that component and keeps the PR scoped to it.",
     },
     {
       label: "Product Details",
       kind: "logline",
-      text: "Live Studio turns the browser into a shared work surface for a human and an AI agent.",
+      text: "The person and the agent work on one page and talk right beside it.",
     },
     {
       kind: "case",
-      text: "Two-way chat sits inside the panel: users can attach the selected element to a message and the agent replies beside the canvas. Channel events handle Claude Code notifications natively, and a 60-second long-polling fallback keeps the flow usable with every other MCP agent.",
+      text: "Chat sits in the panel. You attach the selected element to a message, and the agent answers next to the canvas. Claude Code gets notifications through channel events, and other MCP agents get them through long polling with a 60-second timeout.",
     },
     {
       kind: "case",
-      text: "The variables popover reads values from the project's CSS variables, so every edit lands inside the design system instead of around it. Each change carries the viewport, so the agent can decide whether a fix belongs in base styles or a media query — responsive work stops being guesswork.",
+      text: "The variables popover reads the project's CSS variables, so a new color or spacing value comes from the design system. Each change carries the viewport width, and the agent decides whether the fix goes into base styles or a media query.",
     },
     {
       kind: "subhead",
       title: "One-line install",
-      text: "An npm install plus a single import wires up the panel, the WebSocket bridge, and the MCP server. The installer auto-configures `.mcp.json` and drops skill files for supported agents.",
+      text: "`npm install` and one import set up the panel, the bridge and the MCP server. The installer writes `.mcp.json` and adds skill files for supported agents.",
     },
     {
       kind: "subhead",
       title: "Skill-based agent contract",
-      text: "Live Studio ships a skill describing the protocol, change types, and expected agent behaviors (`ask`, `panic`, `message`, `responding`). Agents follow the same playbook regardless of model.",
+      text: "Live Studio ships a skill with the protocol, the change types and four agent states: `ask`, `panic`, `message` and `responding`. Different models follow the same rules.",
     },
     { kind: "image", aspect: "2460 / 778" },
     {
@@ -430,7 +430,7 @@ const caseSections: Record<string, CaseSection[]> = {
         ["2K+", "npm installs in first weeks"],
         ["0", "Manual handoff between visual edit and PR"],
       ],
-      text: "Live Studio shipped as a published npm package under MIT license and pulled early adoption from teams running Claude Code and Cursor on production frontends. I owned the full stack solo — product vision, editor UX, MCP protocol architecture, Preact client, Node server, packaging, CLI installer, and documentation — and defined a new category along the way: tooling built for AI agents operating on the same interface as the human.",
+      text: "Live Studio is on npm under the MIT license. I built it alone: the editor UX, the MCP protocol, the Preact client, the Node server, the CLI installer and the docs.",
     },
   ],
   openprovider: [
@@ -514,59 +514,59 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       label: "Challenge",
       kind: "logline",
-      text: "A prompt-to-deck product has to do more than call an LLM. Users need structure, hierarchy, slide intent, speaker notes, and a clear way to revise the output without restarting from scratch.",
+      text: "An AI deck tool has to give people a structure they can present and a way to fix one slide without starting over.",
     },
     {
       kind: "case",
-      text: "Existing AI deck tools either dropped a wall of bullet points and called it a presentation, or made users wait silently for a giant model call that often missed the brief. Neither matched how people actually build slides — outline first, then draft, then revise the parts that need work.",
+      text: "Most AI deck tools either returned a page of bullet points or kept people waiting on one long model call that often missed the brief. People build slides in steps: an outline, a draft, then edits where the draft is weak.",
     },
     {
       kind: "case",
-      text: "SlideSurf started with one job: describe the topic and context, then get a deck ready to present or refine. The product had to feel less like a chatbot and more like a co-writer that respects the structure of a presentation.",
+      text: "SlideSurf had one job: you describe the topic and the audience, and you get a deck you can present or refine. It had to work like a co-writer who follows the shape of a presentation.",
     },
     { kind: "image", aspect: "3840 / 1579" },
     {
       label: "Solution",
       kind: "logline",
-      text: "I split generation into planning and content writing, then assembled the deck live in the UI.",
+      text: "I split generation into a plan and the content, and the UI assembles the deck as each slide arrives.",
     },
     {
       kind: "case",
-      text: "Treating the LLM as a single black box was the easy path and also the wrong one. Splitting the job in two — outline first, then per-slide content — gave the product predictable shape, tighter token control, and a much better moment to let users intervene.",
+      text: "One large model call was the easy route. Two steps gave the deck a predictable shape, kept token costs under control and gave people a moment to step in after the outline.",
     },
     {
       kind: "subhead",
       title: "Planner before content",
-      text: "The first LLM step creates the deck structure. A separate generator expands each slide. This gave SlideSurf tighter token control and a more predictable shape than one large model call.",
+      text: "The first call writes the deck structure. A second generator fills in each slide from it.",
     },
     {
       kind: "subhead",
       title: "Streaming generation UX",
-      text: "Users watch the deck come together slide by slide. The app shows progress while it writes titles, bullet points, and speaker notes — replacing the silent wait common in AI tools with a feeling of momentum.",
+      text: "You watch the deck fill in slide by slide: titles, bullet points, then speaker notes. You see progress the whole time instead of a spinner.",
     },
     {
       kind: "subhead",
       title: "Multi-provider routing",
-      text: "I built one abstraction over OpenAI and Anthropic. The app can change models by task and budget without leaking provider details into the UI, which kept unit economics flexible as model prices shifted.",
+      text: "I wrote one layer over OpenAI and Anthropic. SlideSurf picks a model per task and budget, and the UI never shows which provider answered. When model prices changed, I switched models without touching the product.",
     },
     {
       label: "Iteration",
       kind: "logline",
-      text: "SlideSurf treats AI output as editable material, not a finished artifact.",
+      text: "SlideSurf treats the generated deck as a draft you edit.",
     },
     {
       kind: "case",
-      text: "Users can regenerate one slide or refine specific points instead of starting over. That kept the workflow close to how people already edit presentations — surgical changes, not full rewrites — and dramatically lowered the cost of a near-miss generation.",
+      text: "You regenerate one slide or rewrite a few points and keep the rest. People already edit presentations this way, and a near miss costs you one slide instead of a full run.",
     },
     {
       kind: "subhead",
       title: "Slide-level regeneration",
-      text: "A single slide can be regenerated with new instructions while the rest of the deck stays fixed. The user keeps everything that already works.",
+      text: "You give one slide new instructions, and the rest of the deck stays as it is.",
     },
     {
       kind: "subhead",
       title: "Speaker notes by default",
-      text: "Every slide ships with speaker notes generated alongside the visible content. Users present from the first draft instead of writing their own talking points later.",
+      text: "Each slide comes with speaker notes written in the same pass, so you can present from the first draft.",
     },
     { kind: "image", aspect: "2460 / 778" },
     {
@@ -577,7 +577,7 @@ const caseSections: Record<string, CaseSection[]> = {
         ["1.2K+", "Decks generated in first months"],
         ["18%", "Free-to-paid conversion"],
       ],
-      text: "SlideSurf launched with real users and a working monetization loop. I covered the full product end-to-end — concept, UX, frontend, backend, prompt architecture, multi-provider LLM integration, and release — and validated that splitting generation into planner and writer was the right product bet.",
+      text: "SlideSurf launched with paying users. I built it end to end: the concept, UX, frontend, backend, prompts, the provider layer and the release.",
     },
   ],
   "bank-of-cyprus": [
@@ -756,18 +756,18 @@ const caseSections: Record<string, CaseSection[]> = {
       text: "Clearscale's enterprise clients got a faster portal for managed AWS operations, and the company got a frontend it could extend. I owned the path from product decisions to production code.",
     },
     {
-      label: "Concept",
+      label: "2025 Redesign Exploration",
       kind: "logline",
-      text: "The portal grows with what Clearscale sells now: AWS operations run together with Claude agents.",
+      text: "In 2025 I came back to the portal and explored how it would work with AI agents taking the first pass on routine operations.",
     },
     {
       kind: "case",
-      text: "Agents answer first, named engineers sign off on the risky steps, and the client approves from the phone. Whatever waits on the client carries the cover gradient, and the rest stays black on warm gray.",
+      text: "An agent answers a request first, a named engineer signs off on the risky steps, and the client approves from the phone. Whatever waits on the client carries the cover gradient, and the rest stays black on warm gray.",
     },
     {
       kind: "image",
       src: "/images/clearscale/clearscale-phone-app.mp4",
-      alt: "Clearscale iPhone app concept in Liquid Glass: the client taps through Home, Incidents, Cost and Security, each screen building in with its numbers counting up, then asks the chat why S3 cost jumped and gets a change request",
+      alt: "Clearscale iPhone app, 2025 exploration: the client taps through Home, Incidents, Cost and Security, each screen building in with its numbers counting up, then asks the chat why S3 cost jumped and gets a change request",
     },
     {
       kind: "case",
@@ -776,17 +776,17 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       kind: "image",
       src: "/images/clearscale/portal-mobile-2.webp",
-      alt: "Clearscale iPhone app concept: inbox, a maintenance window approved with Face ID, a new request with an agent estimate, and the security score",
+      alt: "Clearscale iPhone app, 2025 exploration: inbox, a maintenance window approved with Face ID, a new request with an agent estimate, and the security score",
       aspect: "1440 / 900",
     },
     {
       kind: "case",
-      text: "Agents get their own section. For each one the client sees runs, quality, cost and the split between Haiku, Sonnet and Opus, so what the AI does on its own is never a black box.",
+      text: "Agents get their own section. For each one the client sees its runs, success rate and cost, so the work it does on its own stays visible.",
     },
     {
       kind: "image",
       src: "/images/clearscale/portal-agents.webp",
-      alt: "Clearscale portal agents concept: four Claude agents with runs, quality, cost and model mix",
+      alt: "Clearscale portal agents section, 2025 exploration: four agents with their runs, success rate and cost",
       aspect: "1440 / 900",
     },
     {
@@ -880,15 +880,15 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       label: "Challenge",
       kind: "logline",
-      text: "Power users were juggling subscriptions across GPT, Claude, Gemini, and regional models. TalkPilot brought that work into one product while keeping model tradeoffs visible to the user.",
+      text: "Power users paid for GPT, Claude, Gemini and regional models separately. TalkPilot put them in one workspace and left the choice of model to the user.",
     },
     {
       kind: "case",
-      text: "Switching providers meant switching tabs, contexts, billing, and history. People paid for three or four subscriptions and still couldn't compare answers side by side. The market was crowded with thin frontends — TalkPilot had to feel like a real workspace, not a model-routing wrapper.",
+      text: "Switching providers meant another tab, another history and another bill. People paid for three or four subscriptions and still couldn't compare answers side by side. The market was full of thin wrappers, so TalkPilot had to hold up as a real workspace.",
     },
     {
       kind: "case",
-      text: "TalkPilot combined multi-model chat, image generation, and web search. Adding providers was the easy part. Pricing, latency, streaming, failures, and model behavior all differ, so the UX needed a consistent surface over deeply uneven infrastructure.",
+      text: "TalkPilot combined chat with 20+ models, image generation and web search. Connecting a new provider was the easy part. Pricing, latency, streaming, errors and model behavior differ between providers, and the interface had to keep those differences out of the user's way.",
     },
     {
       kind: "image",
@@ -899,45 +899,45 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       label: "Solution",
       kind: "logline",
-      text: "I built a multi-model AI workspace with 20+ LLMs and visible model choice.",
+      text: "I built a workspace for 20+ models where you choose the model yourself.",
     },
     {
       kind: "case",
-      text: "I designed model selection as a first-class part of the chat surface instead of hiding it behind an opaque auto-router. Users could see why one model was better for a given task and switch mid-conversation without losing context — which turned out to be the feature paying users cared about most.",
+      text: "I put model selection in the chat itself instead of behind an automatic router. You see which model suits the task and switch in the middle of a conversation without losing context. Paying users valued this feature most.",
     },
     {
       kind: "subhead",
       title: "One interface for 20+ models",
-      text: "TalkPilot brings GPT, Claude, Gemini, Yandex, and other models into one interface. Users keep their work in one place while picking the model that fits the task — and stop paying for parallel subscriptions.",
+      text: "GPT, Claude, Gemini, Yandex and other models share one interface and one history. You pick the model for the task and drop the parallel subscriptions.",
     },
     {
       kind: "subhead",
       title: "Visible model tradeoffs",
-      text: "I kept model selection visible instead of hiding it behind a vague automatic mode. The UI explains speed, quality, and cost in plain language, so users build their own intuition over time.",
+      text: "Each model shows its speed, quality and cost in plain words, so over time you learn which one to reach for.",
     },
     {
       kind: "subhead",
       title: "Full-stack solo build",
-      text: "I owned UX, frontend, backend, and LLM integration. The production stack used React, TypeScript, and Node.js, with provider-specific behavior normalized behind the UI so the user surface stayed coherent.",
+      text: "I did the UX, frontend, backend and LLM integration in React, TypeScript and Node.js. A server layer evens out each provider's quirks, so the chat behaves the same with any model.",
     },
     {
       label: "Growth",
       kind: "logline",
-      text: "TalkPilot found traction as a solo-built AI tool in a crowded market.",
+      text: "TalkPilot found paying users as a solo product in a crowded market.",
     },
     {
       kind: "case",
-      text: "TalkPilot reached 550+ monthly sign-ups and 12% free-to-paid conversion. ProductRadar selected it as #3 Startup of the Month from 500+ submissions, and a regional accelerator accepted it into a cohort — independent validation that the product solved a real pain, not just packaged a trend.",
+      text: "TalkPilot reached 550+ sign-ups a month and 12% free-to-paid conversion. ProductRadar picked it as #3 Startup of the Month out of 500+ submissions, and a regional accelerator took it into a cohort.",
     },
     {
       kind: "subhead",
       title: "Image generation and web search included",
-      text: "I added image generation and live web search inside the same surface, so users got one product across the modalities they actually mixed in a working session.",
+      text: "Image generation and live web search work in the same chat, because people mix them in one working session.",
     },
     {
       kind: "subhead",
-      title: "Subscription that beats the math",
-      text: "One paid plan replaced multiple per-provider subscriptions. The pricing story converted users who were already paying more than TalkPilot cost.",
+      title: "One plan instead of four",
+      text: "One paid plan replaced several provider subscriptions. Users who already paid more than TalkPilot cost converted first.",
     },
     {
       kind: "image",
@@ -953,7 +953,7 @@ const caseSections: Record<string, CaseSection[]> = {
         ["12%", "Free-to-paid conversion"],
         ["#3", "Startup of the Month, ProductRadar"],
       ],
-      text: "TalkPilot shipped with multi-model chat, image generation, and web search, and proved a paid-conversion loop in a market where most AI wrappers never get past free. It gave me a measured solo case across product, design, engineering, LLM integration, and go-to-market.",
+      text: "TalkPilot shipped chat, image generation and web search, and turned free users into paying ones in a market where most AI wrappers stay free. I covered product, design, engineering, LLM integration and launch myself.",
     },
   ],
 };
