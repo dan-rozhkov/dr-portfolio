@@ -12,8 +12,8 @@ describe("getEntries", () => {
   });
 
   it("puts the newest first and links posts to /cases, case studies to /case", () => {
-    expect(entries[0].key).toBe("case:bank-of-cyprus"); // pinned to the top
-    const keys = entries.slice(1).map((e) => e.sortKey);
+    expect(entries.slice(0, TOP_PINNED.length).map((e) => e.key)).toEqual(TOP_PINNED); // pinned to the top
+    const keys = entries.slice(TOP_PINNED.length).map((e) => e.sortKey);
     expect(keys).toEqual([...keys].sort().reverse());
     expect(entries.find((e) => e.key.startsWith("post:"))?.href).toMatch(/\/en\/cases\/[\w-]+\/$/);
     expect(entries.find((e) => e.key === "case:openprovider")).toMatchObject({

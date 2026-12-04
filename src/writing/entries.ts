@@ -26,6 +26,7 @@ export interface CaseEntry {
 
 /** Cases page category of each home-page case study. */
 export const CASE_CATEGORY: Record<string, Category> = {
+  "jetbrains-air": "ai-tools",
   caldera: "ai-tools",
   "bank-of-cyprus": "product-building",
   openprovider: "product-building",
@@ -36,7 +37,7 @@ export const CASE_CATEGORY: Record<string, Category> = {
 const YEARS = /^\d{4}(?:\s*[-–]\s*\d{4})?$/;
 
 /** First on the Cases page (and so first among the home cards). Keep it apart from HOME_PINNED. */
-export const TOP_PINNED = ["case:bank-of-cyprus"];
+export const TOP_PINNED = ["case:jetbrains-air", "case:bank-of-cyprus"];
 
 export function getEntries(lang: Lang = "en"): CaseEntry[] {
   const posts: CaseEntry[] = getPosts().map((p) => ({

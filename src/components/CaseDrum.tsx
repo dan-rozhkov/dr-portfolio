@@ -24,6 +24,15 @@ type DrumCase = {
 
 const CASES: DrumCase[] = [
   {
+    title: "JetBrains Air",
+    href: caseLink("jetbrains-air"),
+    // the case cover (.work/air/cover/render2.mjs, 1728x1080, 60 fps): dots and word pills, then the air logo
+    video: "images/hero/air-logo.mp4",
+    poster: "images/hero/air-logo.webp",
+    // the word pills run wider than a phone's crop: the 2170 card video, centre 85% fitted to the width over its own blur
+    portrait: { video: "images/hero/air-logo-portrait.mp4", poster: "images/hero/air-logo-portrait.webp" },
+  },
+  {
     title: "Bank of Cyprus",
     href: caseLink("bank-of-cyprus"),
     // the case card's logo animation (.work/boc/anim/anim.py, W=1728 H=1080); icon at 52% of the height

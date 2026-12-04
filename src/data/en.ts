@@ -94,6 +94,23 @@ export const hero: Hero = {
 
 export const cases: CaseSummary[] = [
   {
+    id: "jetbrains-air",
+    title: "JetBrains Air",
+    description: [
+      "Air is a software factory: agents take a task from the backlog to a merged pull request, and people step in only where their judgment is needed.",
+      "As a Design Engineer I designed the work screens and built them in code, on a component library made from IntelliJ's own design tokens.",
+    ],
+    meta: [
+      ["Year", "2026"],
+      ["Role", "Design Engineer"],
+      ["Scope", "Agentic Development, Desktop App, Design System"],
+      ["Output", "8 work screens, 40+ components"],
+    ],
+    visual: "ai",
+    preview: { src: "images/air/air-cover.webp", alt: "JetBrains Air logo: lowercase air in white dots on black" },
+    previewVideo: "images/air/air-card.mp4",
+  },
+  {
     id: "bank-of-cyprus",
     title: "PAUSE for Bank of Cyprus",
     description: [
@@ -580,6 +597,125 @@ const caseSections: Record<string, CaseSection[]> = {
       text: "SlideSurf launched with paying users. I built it end to end: the concept, UX, frontend, backend, prompts, the provider layer and the release.",
     },
   ],
+  "jetbrains-air": [
+    {
+      label: "Challenge",
+      kind: "logline",
+      text: "Agents can now write most of the code. The bottleneck moved to the person who plans, answers and approves their work.",
+    },
+    {
+      kind: "case",
+      text: "A team runs Claude, Codex and Junie on a dozen tasks at once. Each task stops to ask a question, request a permission or hand over a pull request, and every stop lands on a person.",
+    },
+    {
+      kind: "case",
+      text: "A chat shows one conversation at a time. With ten tasks in parallel, the person loses track of which one is waiting and why.",
+    },
+    {
+      kind: "image",
+      src: "/images/air/air-overview.webp",
+      alt: "Air project overview for shop-api: 23 tasks by status, today's steps on a timeline, a merge of PR #312 waiting for approval with its checks, agent hours split between Claude, Codex and Junie, and pull requests opened and merged per day",
+      aspect: "1920 / 1200",
+    },
+    {
+      label: "Solution",
+      kind: "logline",
+      text: "I designed Air around the moments that need a person: every handoff comes with the context to decide in one step.",
+    },
+    {
+      kind: "case",
+      text: "Every task follows the team's process: plan, build, verify, review, merge. Agents do the steps, and Air brings the person in at the gates.",
+    },
+    {
+      kind: "subhead",
+      title: "One inbox for every ask",
+      text: "Everything that waits on you lands in My Work: a rounding rule Claude can't pick, a merge into main, a command Codex wants to run in Docker. A question opens with its options, so most answers take one click. Queued work says what it waits for, like “Starts when #312 is merged”.",
+      src: "/images/air/air-inbox.webp",
+      alt: "Air inbox, My Work: five tasks that need you, one for review, two in progress and two queued, with Claude's open question on where to round a percentage discount and three answers to pick from",
+      aspect: "1920 / 1200",
+    },
+    {
+      kind: "subhead",
+      title: "Permissions in the flow",
+      text: "Each task is a chat with the agent's work in it: the files it changed, the tests it ran, the build log. When Claude wants to run a command, it asks right there: allow once, allow Gradle tasks for this task, or deny. The diff sits next to it, with teammates' comments on the lines.",
+      src: "/images/air/air-chat.webp",
+      alt: "Air agent chat for Fix discount rounding: changed files, a passing Gradle test run, Claude asking to run ./gradlew detekt with Allow once, Always allow Gradle tasks in this task and Deny, and the diff of Discount.kt with a teammate's comment on line 21",
+      aspect: "1920 / 1200",
+    },
+    {
+      kind: "subhead",
+      title: "Agents and people on one timeline",
+      text: "Every step of a task sits on one time scale, from reading the tests to the review. Agent steps and human steps share the line, so it's clear who holds the task right now and what starts next.",
+      src: "/images/air/air-schedule.webp",
+      alt: "Air task timeline for Thursday: Claude's finished steps, the rounding rule waiting on you at 3:10, Codex running the checkout test suite, Mira's review of PR #318 and Junie's queued Ktor update",
+      aspect: "1920 / 1200",
+    },
+    {
+      label: "Review",
+      kind: "logline",
+      text: "Everything an agent makes comes back for review, in the form that fits it.",
+    },
+    {
+      kind: "subhead",
+      title: "Code review like in the IDE",
+      text: "Changes open in IntelliJ's side-by-side diff, with its editor colors and the file tree. A note like “Use RoundingMode.HALF_EVEN here, finance rounds to even” goes back to the agent with the review, and the revised change returns.",
+      src: "/images/air/air-code-review.webp",
+      alt: "Air code review of Discount.kt: a side-by-side diff of main and the agent's branch with a review note on line 21, and the changed files in a tree on the left",
+      aspect: "1920 / 1200",
+    },
+    {
+      kind: "subhead",
+      title: "Work beyond code",
+      text: "Agents also write copy, docs and emails. A three-email sequence for delayed orders gets a reviewer and the same choices as a pull request: approve, request changes or say what to change.",
+      src: "/images/air/air-review.webp",
+      alt: "Air review of an order delay email sequence by Claude: three emails with their subjects and send times, Approve and send, Request changes and Other, next to a notifications panel",
+      aspect: "1920 / 1200",
+    },
+    {
+      label: "Routines",
+      kind: "logline",
+      text: "Recurring work runs on its own and asks for a person only when it has to.",
+    },
+    {
+      kind: "subhead",
+      title: "Routines",
+      text: "Issue triage starts when a GitHub issue opens. It reads the runbook, sends a clear fix to Junie and a deeper look to Codex, and tells Mira what it found. Every run is listed with its outcome, and the one waiting for you stands out.",
+      src: "/images/air/air-routines.webp",
+      alt: "Air routine Issue triage: a GitHub trigger, a triage runbook, three outcomes handed to Junie, Codex and Claude, a notification to Mira Holm, 130 runs at 3 m 40 s on average and the latest runs with their outcomes",
+      aspect: "1920 / 1200",
+    },
+    {
+      kind: "subhead",
+      title: "From a habit to a routine",
+      text: "Air notices repeated asks. After a week of morning checks of #shop-api-bugs, Claude offers a daily bug sweep and drafts it in the chat. Nothing runs until you save it.",
+      src: "/images/air/air-routine-draft.webp",
+      alt: "Air chat where Claude offers to turn a morning bug check into a routine and drafts Daily bug sweep: every weekday at 9:00 AM CET, fix what it can, review and choose one outcome, post the result, with a Save routine button",
+      aspect: "1920 / 1200",
+    },
+    {
+      label: "Build",
+      kind: "case",
+      text: "I built every screen in React on a component library I made for Air. Colors and type come from IntelliJ's Int UI theme files, so Air looks at home next to the IDE. The library has light and dark themes, Compact and Comfortable densities, and editor colors generated from IntelliJ's color schemes.",
+    },
+    {
+      kind: "case",
+      text: "Designing in code made every state real: a long task title, an empty review, a toast over a dialog. The screens link to each other, so the whole flow clicks through from the inbox to the merge.",
+    },
+    {
+      label: "Outcomes",
+      kind: "outcomes",
+      stats: [
+        ["8", "Connected screens, from the inbox to the merge"],
+        ["40+", "Components on IntelliJ's design tokens"],
+      ],
+      text: "Air covers the full path of a task, from the backlog to a reviewed, merged change. I designed and built each screen in one loop, so what you see is what runs.",
+    },
+    {
+      kind: "image",
+      src: "/images/air/air-logo-anim.mp4",
+      alt: "JetBrains Air logo animation: white dots slide along their rows on gray and stretch into pills that read JetBrains Air for building software with agents, then a cut to black and the lowercase air logo in dots",
+    },
+  ],
   "bank-of-cyprus": [
     {
       label: "Challenge",
@@ -966,6 +1102,11 @@ interface HeroImage {
 }
 
 const caseHeroImages: Record<string, HeroImage> = {
+  "jetbrains-air": {
+    src: "/images/air/air-cover.webp",
+    alt: "JetBrains Air logo: lowercase air in white dots on black",
+    bleed: true,
+  },
   caldera: {
     src: "/images/sber-india-proto/caldera-hero.webp",
     alt: "Caldera AI logo",
