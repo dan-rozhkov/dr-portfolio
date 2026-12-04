@@ -705,10 +705,11 @@ const caseSections: Record<string, CaseSection[]> = {
       label: "Outcomes",
       kind: "outcomes",
       stats: [
-        ["8", "Connected screens, from the inbox to the merge"],
-        ["40+", "Components on IntelliJ's design tokens"],
+        ["2,300", "People at JetBrains whose agent use Air manages every month"],
+        ["43%", "Of teams on Air turned on routines"],
+        ["+17%", "More reviews approved without changes"],
       ],
-      text: "Air covers the full path of a task, from the backlog to a reviewed, merged change. I designed and built each screen in one loop, so what you see is what runs.",
+      text: "Air covers the full path of a task, from the backlog to a reviewed, merged change. I designed and built its 8 connected screens on 40 components in one loop, so what you see is what runs.",
     },
     {
       kind: "image",
