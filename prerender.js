@@ -193,8 +193,13 @@ fs.writeFileSync(path.join(distDir, "sitemap.xml"), sitemap);
 console.log("wrote sitemap.xml");
 
 // Update robots.txt to point to new sitemap location
+// Case and post pictures stay out of image search; the pages themselves are indexed.
 const robots = `User-agent: *
 Allow: /en/
+
+User-agent: Googlebot-Image
+Disallow: /images/
+
 Sitemap: ${SITE_ORIGIN}/sitemap.xml
 `;
 fs.writeFileSync(path.join(distDir, "robots.txt"), robots);

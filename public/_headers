@@ -1,0 +1,3 @@
+# Case and post pictures and videos stay out of search and image search.
+/images/*
+  X-Robots-Tag: noindex, noimageindex
