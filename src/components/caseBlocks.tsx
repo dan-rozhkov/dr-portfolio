@@ -24,14 +24,7 @@ export function Media({
   if (!src) return <Placeholder aspect={aspect} />;
   // key: a browser picks among <source> children only on first load, so a new src needs a new element
   if (isVideo(src)) return <CaseVideo key={src} src={src} alt={alt} eager={loading === "eager"} />;
-  return (
-    <img
-      className="cs-image"
-      src={assetUrl(src)}
-      alt={alt || ""}
-      loading={loading}
-    />
-  );
+  return <img className="cs-image" src={assetUrl(src)} alt={alt || ""} loading={loading} />;
 }
 
 /**
@@ -56,7 +49,11 @@ function CaseVideo({ src, alt, eager }: { src: string; alt?: string; eager: bool
     <video
       ref={ref}
       className={`cs-image${portrait ? " cs-image--portrait" : ""}`}
-      style={portrait ? ({ "--media-ratio": `${size.width} / ${size.height}` } as CSSProperties) : undefined}
+      style={
+        portrait
+          ? ({ "--media-ratio": `${size.width} / ${size.height}` } as CSSProperties)
+          : undefined
+      }
       {...size}
       {...lazyVideoProps(!eager)}
       poster={LOADING_POSTER}
@@ -76,11 +73,7 @@ function CaseVideo({ src, alt, eager }: { src: string; alt?: string; eager: bool
 
 function Placeholder({ aspect }: { aspect?: string }) {
   return (
-    <div
-      className="cs-image"
-      style={{ aspectRatio: aspect || "16 / 9" }}
-      aria-hidden="true"
-    />
+    <div className="cs-image" style={{ aspectRatio: aspect || "16 / 9" }} aria-hidden="true" />
   );
 }
 
@@ -138,6 +131,25 @@ export function Subhead({ item, html }: { item: SubheadSection; html?: boolean }
   );
 }
 
+/** A subhead on its own: title and text in the text column, then the media at full width. */
+export function WideSubhead({ item, html }: { item: SubheadSection; html?: boolean }) {
+  return (
+    <div className="cs-wide">
+      <div className="cs-row">
+        <div className="cs-wide-text">
+          <h3>{item.title}</h3>
+          <RichText text={item.text} html={html} />
+        </div>
+      </div>
+      {item.src && (
+        <div className="cs-image-row">
+          <Media src={item.src} alt={item.alt} aspect={item.aspect} />
+        </div>
+      )}
+    </div>
+  );
+}
+
 export function Section({ section }: { section: CaseSection }) {
   const t = useT();
 
@@ -166,11 +178,7 @@ export function Section({ section }: { section: CaseSection }) {
   if (section.kind === "image") {
     return (
       <div className="cs-image-row">
-        <Media
-          src={section.src}
-          alt={section.alt}
-          aspect={section.aspect}
-        />
+        <Media src={section.src} alt={section.alt} aspect={section.aspect} />
       </div>
     );
   }
@@ -186,7 +194,7 @@ export function Section({ section }: { section: CaseSection }) {
   }
 
   if (section.kind === "subhead") {
-    return <Subhead item={section} />;
+    return section.wide ? <WideSubhead item={section} /> : <Subhead item={section} />;
   }
 
   const textClass = section.kind === "logline" ? "cs-logline" : "cs-case-text";
@@ -226,10 +234,7 @@ export function Slider({ items, html }: { items: SubheadSection[]; html?: boolea
       const total = rect.height - vh;
       const scrolled = Math.max(0, Math.min(total, -rect.top));
       const progress = total > 0 ? scrolled / total : 0;
-      const idx = Math.min(
-        items.length - 1,
-        Math.floor(progress * items.length + 0.0001)
-      );
+      const idx = Math.min(items.length - 1, Math.floor(progress * items.length + 0.0001));
       setActive(idx);
     };
 
@@ -243,11 +248,7 @@ export function Slider({ items, html }: { items: SubheadSection[]; html?: boolea
   }, [items.length]);
 
   return (
-    <div
-      ref={containerRef}
-      className="cs-slider"
-      style={{ height: `${items.length * 100}vh` }}
-    >
+    <div ref={containerRef} className="cs-slider" style={{ height: `${items.length * 100}vh` }}>
       <div className="cs-slider-sticky">
         <div className="cs-slider-grid">
           <div className="cs-slider-text">
@@ -264,12 +265,13 @@ export function Slider({ items, html }: { items: SubheadSection[]; html?: boolea
               </div>
             ))}
           </div>
-          <div className="cs-slider-media" style={sharedAspect ? { aspectRatio: sharedAspect } : undefined}>
+          <div
+            className="cs-slider-media"
+            style={sharedAspect ? { aspectRatio: sharedAspect } : undefined}
+          >
             {items.map((item, i) => (
               <div
-                className={`cs-slider-media-slide${
-                  i === active ? " is-active" : ""
-                }`}
+                className={`cs-slider-media-slide${i === active ? " is-active" : ""}`}
                 key={i}
                 aria-hidden={i !== active}
               >
@@ -279,10 +281,7 @@ export function Slider({ items, html }: { items: SubheadSection[]; html?: boolea
           </div>
           <div className="cs-slider-dots" aria-hidden="true">
             {items.map((_, i) => (
-              <span
-                className={`cs-dot${i === active ? " is-active" : ""}`}
-                key={i}
-              />
+              <span className={`cs-dot${i === active ? " is-active" : ""}`} key={i} />
             ))}
           </div>
         </div>

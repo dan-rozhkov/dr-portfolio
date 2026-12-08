@@ -240,6 +240,27 @@ body:has(.case-study)::-webkit-scrollbar {
   border-radius: 0;
 }
 
+.cs-wide {
+  display: grid;
+  gap: 40px;
+}
+
+.cs-wide-text {
+  grid-column: 7 / 15;
+}
+
+.cs-wide-text h3 {
+  margin: 0 0 16px;
+  font-size: var(--text-2xl);
+  font-weight: 500;
+  line-height: var(--leading-heading);
+  letter-spacing: -0.02em;
+}
+
+.cs-wide-text p {
+  margin: 0;
+}
+
 .cs-slider {
   position: relative;
   width: 100%;
@@ -430,6 +451,7 @@ body:has(.case-study)::-webkit-scrollbar {
   .cs-title-name,
   .cs-logline,
   .cs-subhead-side h3,
+  .cs-wide-text h3,
   .cs-slider-slide h3,
   .cs-stat-value {
     font-size: var(--text-2xl);
@@ -468,6 +490,14 @@ body:has(.case-study)::-webkit-scrollbar {
   .cs-row,
   .cs-subhead {
     row-gap: 16px;
+  }
+
+  .cs-wide {
+    gap: 24px;
+  }
+
+  .cs-wide-text {
+    grid-column: 1 / 17;
   }
 
   .cs-sections {

@@ -55,6 +55,8 @@ export type CaseSection =
       kind: "subhead";
       title: string;
       text: string;
+      /** stands alone: title and text, then the media at full width, never in a slider */
+      wide?: boolean;
       src?: string;
       alt?: string;
       aspect?: string;
@@ -627,17 +629,17 @@ const caseSections: Record<string, CaseSection[]> = {
       text: "Every task follows the team's process: plan, build, verify, review, merge. Agents do the steps, and Air brings the person in at the gates.",
     },
     {
-      kind: "case",
+      kind: "subhead",
+      wide: true,
+      title: "The team's process as a workflow",
       text: "A team tells the workflow agent how it ships, and Air lays that out as steps. Each step has an owner and a gate: CI green, a review check or a person's approval. A decision sends patches that touch payments to Security review, and a rising error rate after the canary sends the work back to Patch.",
-    },
-    {
-      kind: "image",
       src: "/images/air/air-workflow.mp4",
       alt: "Air workflow Hotfix, close up at an angle: steps appear one by one from Triage the incident to Patch with arrows drawn between them, the decision Touches payments? splits into Security review and Canary deploy, a dashed line runs back from Watch the error rate to Patch, and the decision is selected with its settings beside it",
       aspect: "1920 / 1200",
     },
     {
       kind: "subhead",
+      wide: true,
       title: "One inbox for every ask",
       text: "Everything that waits on you lands in My Work: a rounding rule Claude can't pick, a merge into main, a command Codex wants to run in Docker. A question opens with its options, so most answers take one click. Queued work says what it waits for, like “Starts when #312 is merged”.",
       src: "/images/air/air-inbox.mp4",
@@ -646,6 +648,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "Permissions in the flow",
       text: "Each task is a chat with the agent's work in it: the files it changed, the tests it ran, the build log. When Claude wants to run a command, it asks right there: allow once, allow Gradle tasks for this task, or deny. Once allowed, the command runs and the turn ends with the changed files ready for review.",
       src: "/images/air/air-chat.mp4",
@@ -654,6 +657,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "Agents and people on one timeline",
       text: "Every step of a task sits on one time scale, from reading the tests to the review. Agent steps and human steps share the line, so it's clear who holds the task right now and what starts next.",
       src: "/images/air/air-schedule.webp",
@@ -667,6 +671,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "Code review like in the IDE",
       text: "Changes open in IntelliJ's side-by-side diff, with its editor colors and the file tree. A note like “Use RoundingMode.HALF_EVEN here, finance rounds to even” goes back to the agent with the review, and the revised change returns.",
       src: "/images/air/air-code-review.webp",
@@ -675,6 +680,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "Work beyond code",
       text: "Agents also write copy, docs and emails. A three-email sequence for delayed orders gets a reviewer and the same choices as a pull request: approve, request changes or say what to change.",
       src: "/images/air/air-review.webp",
@@ -688,6 +694,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "Routines",
       text: "Issue triage starts when a GitHub issue opens. It reads the runbook, sends a clear fix to Junie and a deeper look to Codex, and tells Mira what it found. Every run is listed with its outcome, and the one waiting for you stands out.",
       src: "/images/air/air-routines.webp",
@@ -696,6 +703,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      wide: true,
       title: "From a habit to a routine",
       text: "Air notices repeated asks. After a week of morning checks of #shop-api-bugs, Claude offers a daily bug sweep and drafts it in the chat. Nothing runs until you save it.",
       src: "/images/air/air-routine-draft.mp4",

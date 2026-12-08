@@ -3,8 +3,7 @@ import type { CaseSection } from "../data/portfolio";
 export type SubheadSection = Extract<CaseSection, { kind: "subhead" }>;
 
 export type Group =
-  | { kind: "slider"; items: SubheadSection[] }
-  | { kind: "single"; section: CaseSection };
+  { kind: "slider"; items: SubheadSection[] } | { kind: "single"; section: CaseSection };
 
 export function groupSections(sections: CaseSection[]): Group[] {
   const groups: Group[] = [];
@@ -20,7 +19,7 @@ export function groupSections(sections: CaseSection[]): Group[] {
   };
 
   for (const s of sections) {
-    if (s.kind === "subhead") {
+    if (s.kind === "subhead" && !s.wide) {
       buffer.push(s);
     } else {
       flush();
