@@ -628,6 +628,14 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "subhead",
+      title: "The team's process as a workflow",
+      text: "A team tells the workflow agent how it ships, and Air lays that out as steps. Each step has an owner and a gate: CI green, a review check or a person's approval. A decision sends patches that touch payments to Security review, and a rising error rate after the canary sends the work back to Patch.",
+      src: "/images/air/air-workflow.mp4",
+      alt: "Air workflow Hotfix, close up at an angle: steps appear one by one from Triage the incident to Patch with arrows drawn between them, the decision Touches payments? splits into Security review and Canary deploy, a dashed line runs back from Watch the error rate to Patch, and the decision is selected with its settings beside it",
+      aspect: "1920 / 1200",
+    },
+    {
+      kind: "subhead",
       title: "One inbox for every ask",
       text: "Everything that waits on you lands in My Work: a rounding rule Claude can't pick, a merge into main, a command Codex wants to run in Docker. A question opens with its options, so most answers take one click. Queued work says what it waits for, like “Starts when #312 is merged”.",
       src: "/images/air/air-inbox.mp4",
