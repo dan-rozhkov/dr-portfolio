@@ -627,9 +627,11 @@ const caseSections: Record<string, CaseSection[]> = {
       text: "Every task follows the team's process: plan, build, verify, review, merge. Agents do the steps, and Air brings the person in at the gates.",
     },
     {
-      kind: "subhead",
-      title: "The team's process as a workflow",
+      kind: "case",
       text: "A team tells the workflow agent how it ships, and Air lays that out as steps. Each step has an owner and a gate: CI green, a review check or a person's approval. A decision sends patches that touch payments to Security review, and a rising error rate after the canary sends the work back to Patch.",
+    },
+    {
+      kind: "image",
       src: "/images/air/air-workflow.mp4",
       alt: "Air workflow Hotfix, close up at an angle: steps appear one by one from Triage the incident to Patch with arrows drawn between them, the decision Touches payments? splits into Security review and Canary deploy, a dashed line runs back from Watch the error rate to Patch, and the decision is selected with its settings beside it",
       aspect: "1920 / 1200",
