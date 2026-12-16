@@ -18,7 +18,7 @@ links:
 cover: /images/writing/qure/cover-mint.mp4
 thumb: /images/writing/qure/cover-mint.webp
 thumbVideo: /images/writing/qure/cover-mint.mp4
-ogImage: /images/writing/qure/og-swirl-cold.png
+ogImage: /images/writing/qure/og-mint.png
 ---
 
 ## Challenge
