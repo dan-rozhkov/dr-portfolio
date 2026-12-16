@@ -24,6 +24,14 @@ type DrumCase = {
 
 const CASES: DrumCase[] = [
   {
+    title: "Qure",
+    href: postLink("qure"),
+    video: "images/writing/qure/cover-mint.mp4", // the case cover
+    poster: "images/writing/qure/cover-mint.webp",
+    // the mark is a little wider than a phone's crop: the cover's centre, padded to 2:3 with its own flat ground
+    portrait: { video: "images/hero/qure-mint-portrait.mp4", poster: "images/hero/qure-mint-portrait.webp" },
+  },
+  {
     title: "JetBrains Air",
     href: caseLink("jetbrains-air"),
     // the case cover (.work/air/cover/render2.mjs, 1728x1080, 60 fps): dots and word pills, then the air logo
@@ -57,14 +65,6 @@ const CASES: DrumCase[] = [
     poster: "images/hero/caldera-logo.webp",
     // the wordmark is wider than a phone's crop: same video, fitted to the width over its own blur
     portrait: { video: "images/hero/caldera-logo-portrait.mp4", poster: "images/hero/caldera-logo-portrait.webp" },
-  },
-  {
-    title: "Qure",
-    href: postLink("qure"),
-    video: "images/writing/qure/cover-mint.mp4", // the case cover
-    poster: "images/writing/qure/cover-mint.webp",
-    // the mark is a little wider than a phone's crop: the cover's centre, padded to 2:3 with its own flat ground
-    portrait: { video: "images/hero/qure-mint-portrait.mp4", poster: "images/hero/qure-mint-portrait.webp" },
   },
   {
     title: "Clearscale",
