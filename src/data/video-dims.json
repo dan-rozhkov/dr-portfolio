@@ -115,6 +115,10 @@
     1120,
     700
   ],
+  "images/hero/qure-mint-portrait.mp4": [
+    1080,
+    1620
+  ],
   "images/hero/suflyor-full.mp4": [
     1728,
     1080
@@ -210,6 +214,10 @@
   "images/writing/qure/card-spin-cold.mp4": [
     1920,
     1080
+  ],
+  "images/writing/qure/cover-mint.mp4": [
+    1920,
+    1200
   ],
   "images/writing/sideform-desktop/cu-composer.mp4": [
     1600,

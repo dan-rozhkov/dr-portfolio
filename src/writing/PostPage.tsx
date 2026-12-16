@@ -38,7 +38,13 @@ function Cover({ post }: { post: Post }) {
   }
   return (
     <div className="post-cover">
-      <Media src={post.cover} alt={post.title} loading="eager" />
+      {/* a video cover that is also the card video opens on the card's poster */}
+      <Media
+        src={post.cover}
+        alt={post.title}
+        poster={post.cover === post.thumbVideo ? post.thumb : undefined}
+        loading="eager"
+      />
     </div>
   );
 }

@@ -15,11 +15,9 @@ stack:
 links:
   - label: Site
     url: https://quretests.com/
-cover: /images/writing/qure/cover-swirl-cold.webp
-coverLive: qure-swirl
-coverMark: /images/writing/qure/mark.svg
-thumb: /images/writing/qure/card-spin-cold.webp
-thumbVideo: /images/writing/qure/card-spin-cold.mp4
+cover: /images/writing/qure/cover-mint.mp4
+thumb: /images/writing/qure/cover-mint.webp
+thumbVideo: /images/writing/qure/cover-mint.mp4
 ogImage: /images/writing/qure/og-swirl-cold.png
 ---
 

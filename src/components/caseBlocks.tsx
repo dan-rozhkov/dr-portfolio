@@ -14,16 +14,19 @@ export function Media({
   src,
   alt,
   aspect,
+  poster,
   loading = "lazy",
 }: {
   src?: string;
   alt?: string;
   aspect?: string;
+  /** path under public/; a video's first frame, instead of the light-grey one */
+  poster?: string;
   loading?: "lazy" | "eager";
 }) {
   if (!src) return <Placeholder aspect={aspect} />;
   // key: a browser picks among <source> children only on first load, so a new src needs a new element
-  if (isVideo(src)) return <CaseVideo key={src} src={src} alt={alt} eager={loading === "eager"} />;
+  if (isVideo(src)) return <CaseVideo key={src} src={src} alt={alt} poster={poster} eager={loading === "eager"} />;
   return <img className="cs-image" src={assetUrl(src)} alt={alt || ""} loading={loading} />;
 }
 
@@ -39,9 +42,20 @@ const LOADING_POSTER = `data:image/svg+xml,${encodeURIComponent(
  * A muted looping video in a case or post. Lazy ones fetch only their header (for the
  * size) until they come within a screen of view; the eager hero starts right away.
  */
-function CaseVideo({ src, alt, eager }: { src: string; alt?: string; eager: boolean }) {
+function CaseVideo({
+  src,
+  alt,
+  poster,
+  eager,
+}: {
+  src: string;
+  alt?: string;
+  poster?: string;
+  eager: boolean;
+}) {
   const ref = useRef<HTMLVideoElement>(null);
-  useViewportPlayback(ref, { rootMargin: "100% 0px" });
+  // with a real poster there is a still to rest on, so reduced motion keeps the video on it
+  useViewportPlayback(ref, { rootMargin: "100% 0px", respectReducedMotion: !!poster });
   const size = videoSize(src);
   // Safari sizes the box by the 16:10 poster, Chromium by the video; CSS sets a portrait one's ratio explicitly
   const portrait = size && size.height > size.width;
@@ -56,8 +70,8 @@ function CaseVideo({ src, alt, eager }: { src: string; alt?: string; eager: bool
       }
       {...size}
       {...lazyVideoProps(!eager)}
-      poster={LOADING_POSTER}
-      autoPlay={eager}
+      poster={poster ? assetUrl(poster) : LOADING_POSTER}
+      autoPlay={eager && !poster}
       loop
       muted
       playsInline
