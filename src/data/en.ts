@@ -318,7 +318,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "case",
-      text: "On the phone the same day reads at a glance: inflow by day and by rail, the balance chart, and the taxes due next, with today's deadline in orange.",
+      text: "On the phone the same day reads at a glance: inflow by day, the balance chart, and the taxes due next, with today's deadline in orange.",
     },
     {
       kind: "image",
