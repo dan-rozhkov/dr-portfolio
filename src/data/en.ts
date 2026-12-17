@@ -322,8 +322,8 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "image",
-      src: "/images/sber-india-proto/caldera-stats-pair-v2.mp4",
-      alt: "A hand holding a phone with Caldera weekly inflow statistics and bottom navigation, beside the rupee balance chart with upcoming tax payments",
+      src: "/images/sber-india-proto/caldera-stats-pair-v3.mp4",
+      alt: "A macro shot of a phone with the dark Caldera weekly inflow chart, where the highlight slides from Friday to Thursday and a card shows ₹9.1 L, beside the rupee balance chart with upcoming tax payments",
       aspect: "1920 / 1200",
     },
     {
