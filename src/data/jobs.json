@@ -1,12 +1,185 @@
 {
   "generatedFrom": "labor-market-radar",
-  "lastCheck": "2026-12-16T06:45:00.000Z",
+  "lastCheck": "2026-12-18T06:45:00.000Z",
   "stats": {
-    "open": 128,
-    "newThisWeek": 42,
-    "closedThisWeek": 1
+    "open": 125,
+    "newThisWeek": 33,
+    "closedThisWeek": 0
   },
   "jobs": [
+    {
+      "id": "clera_mts_design_engineer",
+      "title": "Member of Technical Staff, Design Engineer",
+      "company": "Clera",
+      "family": "Design Engineer",
+      "location": "New York, United States",
+      "regions": [
+        "us"
+      ],
+      "mode": "onsite",
+      "seniority": null,
+      "salary": "$225–350k / yr",
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "interface design",
+        "prototyping",
+        "frontend coding",
+        "design systems"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/c11ed7d2-c8bf-4fd3-b729-db7ed8a7dd4f"
+    },
+    {
+      "id": "writer_design_engineer_uk",
+      "title": "Design engineer (UK)",
+      "company": "WRITER",
+      "family": "Design Engineer",
+      "location": "London, United Kingdom",
+      "regions": [
+        "europe"
+      ],
+      "mode": "hybrid",
+      "seniority": null,
+      "salary": null,
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "design systems",
+        "frontend coding",
+        "interface design",
+        "production delivery"
+      ],
+      "url": "https://jobs.ashbyhq.com/WRITER/fe8fd0fb-b605-4be1-b9a5-d296bfdc8c30"
+    },
+    {
+      "id": "clera_gtm_engineer",
+      "title": "GTM Engineer",
+      "company": "Clera",
+      "family": "GTM Engineer",
+      "location": "Berlin, Germany",
+      "regions": [
+        "europe"
+      ],
+      "mode": "hybrid",
+      "seniority": "junior/middle",
+      "salary": "€55–70k / yr",
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "workflow automation",
+        "data enrichment",
+        "revenue funnel"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/79972d70-a4f0-425e-aab2-3c2edccb716e"
+    },
+    {
+      "id": "hud_gtm_engineer_intern",
+      "title": "GTM Engineer Intern (Summer 2027)",
+      "company": "HUD",
+      "family": "GTM Engineer",
+      "location": "San Francisco, United States",
+      "regions": [
+        "us"
+      ],
+      "mode": "hybrid",
+      "seniority": "intern",
+      "salary": null,
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "workflow automation",
+        "data enrichment",
+        "revenue funnel"
+      ],
+      "url": "https://jobs.ashbyhq.com/hud/85307abc-060e-4dd1-9b49-d5e018da2b70"
+    },
+    {
+      "id": "clera_product_engineer_consumer",
+      "title": "Product Engineer, Consumer",
+      "company": "Clera",
+      "family": "Product Builder",
+      "location": "Palo Alto, United States",
+      "regions": [
+        "us"
+      ],
+      "mode": "onsite",
+      "seniority": null,
+      "salary": "$200–350k / yr",
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "product discovery",
+        "production delivery",
+        "frontend coding",
+        "product analytics"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/02ed9d3d-2d6b-4ef7-8b7d-e8320b605ed1"
+    },
+    {
+      "id": "clera_founding_product_engineer_sf",
+      "title": "Founding Product Engineer",
+      "company": "Clera",
+      "family": "Product Builder",
+      "location": "San Francisco, United States",
+      "regions": [
+        "us"
+      ],
+      "mode": "onsite",
+      "seniority": null,
+      "salary": "$180–250k / yr",
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "product discovery",
+        "production delivery",
+        "frontend coding",
+        "api integration"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/565d13fb-ca8b-4a65-8321-ac383bc22e4c"
+    },
+    {
+      "id": "clera_product_engineer_sf",
+      "title": "Product Engineer",
+      "company": "Clera",
+      "family": "Product Builder",
+      "location": "San Francisco, United States",
+      "regions": [
+        "us"
+      ],
+      "mode": "hybrid",
+      "seniority": null,
+      "salary": "$100–225k / yr",
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "product discovery",
+        "production delivery",
+        "frontend coding",
+        "api integration"
+      ],
+      "url": "https://jobs.ashbyhq.com/Clera/d00aeede-9599-4d75-a230-b7b3f352bd52"
+    },
+    {
+      "id": "bjak_product_engineer_ai_finance",
+      "title": "Product Engineer - AI Finance",
+      "company": "BJAK",
+      "family": "Product Builder",
+      "location": "Remote (multiple countries)",
+      "regions": [
+        "other"
+      ],
+      "mode": "remote",
+      "seniority": null,
+      "salary": null,
+      "firstSeen": "2026-12-18T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
+      "skills": [
+        "product discovery",
+        "production delivery",
+        "product analytics"
+      ],
+      "url": "https://jobs.ashbyhq.com/bjakcareer/34732fcc-6d20-4bff-aba4-fe82f407e046"
+    },
     {
       "id": "allica_bank_product_engineer",
       "title": "Product Engineer",
@@ -20,7 +193,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -42,7 +215,7 @@
       "seniority": null,
       "salary": "$150–400k / yr",
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -63,7 +236,7 @@
       "seniority": null,
       "salary": "$100–225k / yr",
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -85,7 +258,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -107,7 +280,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "experimentation",
@@ -128,7 +301,7 @@
       "seniority": null,
       "salary": "£100–130k / yr",
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "product discovery",
@@ -149,7 +322,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-16T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "interface design",
@@ -171,7 +344,7 @@
       "seniority": null,
       "salary": "£100–130k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -192,7 +365,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding"
@@ -212,7 +385,7 @@
       "seniority": null,
       "salary": "$175–300k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -233,7 +406,7 @@
       "seniority": null,
       "salary": "$175–250k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding"
@@ -253,7 +426,7 @@
       "seniority": null,
       "salary": "$175–200k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration"
@@ -273,7 +446,7 @@
       "seniority": null,
       "salary": "$120–180k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -294,7 +467,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "workflow automation",
@@ -315,7 +488,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration"
@@ -335,7 +508,7 @@
       "seniority": null,
       "salary": "$180–210k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -356,7 +529,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration"
@@ -376,7 +549,7 @@
       "seniority": "staff",
       "salary": "$210–325k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -397,7 +570,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "frontend coding"
@@ -417,7 +590,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -438,7 +611,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery"
@@ -458,7 +631,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -479,7 +652,7 @@
       "seniority": "senior",
       "salary": "$150–240k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding",
@@ -500,7 +673,7 @@
       "seniority": "senior",
       "salary": "$165–183k / yr",
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding",
@@ -521,7 +694,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-14T06:39:20.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding"
@@ -541,7 +714,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -563,7 +736,7 @@
       "seniority": null,
       "salary": "$150–165k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -585,7 +758,7 @@
       "seniority": null,
       "salary": "$140–160k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "data enrichment",
@@ -607,7 +780,7 @@
       "seniority": null,
       "salary": "$110–150k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -628,7 +801,7 @@
       "seniority": null,
       "salary": "$100–180k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -650,7 +823,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -672,35 +845,13 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
         "design systems"
       ],
       "url": "https://jobs.ashbyhq.com/Braintrust/57487086-68ae-4c81-8c62-c6157c20e4ac"
-    },
-    {
-      "id": "hud_0b162d2d-1390-41b5-8202-40cbc1771f3d",
-      "title": "Product Engineer, Frontend & Design",
-      "company": "HUD",
-      "family": "Design Engineer",
-      "location": "San Francisco, United States",
-      "regions": [
-        "us"
-      ],
-      "mode": "onsite",
-      "seniority": null,
-      "salary": "$100–225k / yr",
-      "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "interface design",
-        "frontend coding",
-        "production delivery",
-        "design systems"
-      ],
-      "url": "https://jobs.ashbyhq.com/hud/0b162d2d-1390-41b5-8202-40cbc1771f3d"
     },
     {
       "id": "g2_92dc2275-115f-4676-a607-fdda964e8121",
@@ -715,7 +866,7 @@
       "seniority": "senior",
       "salary": "$150–175k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -736,7 +887,7 @@
       "seniority": "senior",
       "salary": "$170–250k / yr",
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "api integration",
@@ -757,7 +908,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-12-11T06:30:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "frontend coding",
@@ -778,7 +929,7 @@
       "seniority": "mid",
       "salary": "$175–225k / yr",
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -800,7 +951,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -822,7 +973,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -844,7 +995,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "design systems",
@@ -866,7 +1017,7 @@
       "seniority": "mid",
       "salary": "$80–125k / yr",
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "data enrichment",
@@ -888,7 +1039,7 @@
       "seniority": "mid",
       "salary": "CAD 110–160k / yr",
       "firstSeen": "2026-12-09T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "data enrichment",
@@ -910,7 +1061,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-08T07:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "production delivery",
@@ -931,7 +1082,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-12-07T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
@@ -953,7 +1104,7 @@
       "seniority": "senior",
       "salary": "$240–290k / yr",
       "firstSeen": "2026-12-07T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
@@ -974,7 +1125,7 @@
       "seniority": null,
       "salary": "$120–180k / yr",
       "firstSeen": "2026-12-04T06:32:23.753Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding"
@@ -994,7 +1145,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-02T06:31:25.854Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery"
@@ -1014,7 +1165,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-02T06:31:25.854Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1035,7 +1186,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-02T06:31:24.777Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1057,7 +1208,7 @@
       "seniority": null,
       "salary": "$120–200k / yr",
       "firstSeen": "2026-12-02T06:31:24.777Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1079,7 +1230,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-12-01T07:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "production delivery",
@@ -1100,7 +1251,7 @@
       "seniority": null,
       "salary": "$167–228k / yr",
       "firstSeen": "2026-11-30T06:33:02.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "api integration",
         "ai assisted building"
@@ -1120,7 +1271,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-27T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -1141,7 +1292,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-25T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1163,7 +1314,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-25T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "ai assisted building",
@@ -1184,7 +1335,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-25T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding",
@@ -1206,7 +1357,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-25T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "workflow automation",
@@ -1228,7 +1379,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-25T00:00:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -1251,7 +1402,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-23T06:45:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1273,7 +1424,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-18T06:35:35.412Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "user research",
@@ -1295,7 +1446,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-18T06:32:32.625Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1317,7 +1468,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-18T06:32:32.625Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
@@ -1338,7 +1489,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-18T06:32:32.625Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery"
@@ -1358,7 +1509,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-18T06:32:32.625Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1379,7 +1530,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-16T06:35:04.914Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1400,7 +1551,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-16T06:32:12.910Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1422,7 +1573,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-16T06:32:12.910Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1444,7 +1595,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-13T06:35:10.437Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "workflow automation",
@@ -1466,7 +1617,7 @@
       "seniority": "staff",
       "salary": null,
       "firstSeen": "2026-11-13T06:35:09.894Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1488,7 +1639,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-13T06:35:09.894Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1509,7 +1660,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-13T06:35:09.759Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery"
@@ -1529,7 +1680,7 @@
       "seniority": "Senior / Staff",
       "salary": null,
       "firstSeen": "2026-11-13T06:35:09.512Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1551,7 +1702,7 @@
       "seniority": "head",
       "salary": null,
       "firstSeen": "2026-11-11T06:37:11.599Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1573,7 +1724,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.823Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "product discovery"
@@ -1593,7 +1744,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.823Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "product discovery",
@@ -1615,7 +1766,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.803Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
@@ -1636,7 +1787,7 @@
       "seniority": "senior",
       "salary": "$150–200k / yr",
       "firstSeen": "2026-11-11T06:35:53.803Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
@@ -1658,35 +1809,13 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "production delivery",
         "revenue funnel"
       ],
       "url": "https://jobs.ashbyhq.com/halter/400d2518-86ff-4f68-b40e-7bb30cc9da84"
-    },
-    {
-      "id": "kubermatic_71699c9c-bca3-4bfe-87dd-978ba5342aa5",
-      "title": "GTM Engineer – HubSpot, Automation & AI (f/m/d)",
-      "company": "Kubermatic",
-      "family": "GTM Engineer",
-      "location": "Remote +1",
-      "regions": [
-        "other"
-      ],
-      "mode": "remote",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "crm operations",
-        "workflow automation",
-        "api integration",
-        "revenue funnel"
-      ],
-      "url": "https://jobs.ashbyhq.com/kubermatic/71699c9c-bca3-4bfe-87dd-978ba5342aa5"
     },
     {
       "id": "lemlist_4780f8ba-41be-42c7-9981-35938d12cc76",
@@ -1701,7 +1830,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "revenue funnel",
@@ -1723,7 +1852,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "api integration",
         "crm operations",
@@ -1745,7 +1874,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "data enrichment",
         "workflow automation",
@@ -1767,7 +1896,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-11T06:35:53.606Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "production delivery",
@@ -1788,7 +1917,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-09T06:34:51.555Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -1796,28 +1925,6 @@
         "api integration"
       ],
       "url": "https://jobs.ashbyhq.com/formula/298c46ea-3dbb-420f-9be0-20b2edcb0c01"
-    },
-    {
-      "id": "multiverse_9aef77c9-0b58-4947-8004-fc9ce809c70a",
-      "title": "GTM Engineer",
-      "company": "Multiverse",
-      "family": "GTM Engineer",
-      "location": "London, United Kingdom",
-      "regions": [
-        "europe"
-      ],
-      "mode": "hybrid",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-11-09T06:32:29.355Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "crm operations",
-        "workflow automation",
-        "api integration",
-        "ai assisted building"
-      ],
-      "url": "https://jobs.ashbyhq.com/multiverse/9aef77c9-0b58-4947-8004-fc9ce809c70a"
     },
     {
       "id": "clay_labs_7d362dfe-02b5-48a6-bce3-67f9de9724d0",
@@ -1832,7 +1939,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-09T06:32:29.355Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "workflow automation",
@@ -1854,7 +1961,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-09T06:32:29.354Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1862,27 +1969,6 @@
         "user research"
       ],
       "url": "https://jobs.ashbyhq.com/stuut-ai/48480e10-4f5d-4d05-991d-e313d598029b"
-    },
-    {
-      "id": "writer_c47f4fea-c97a-48cd-a121-aad079bd89db",
-      "title": "Design engineer (US)",
-      "company": "WRITER",
-      "family": "Design Engineer",
-      "location": "New York +4",
-      "regions": [
-        "us"
-      ],
-      "mode": "hybrid",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-11-09T06:32:29.354Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "frontend coding",
-        "production delivery",
-        "design systems"
-      ],
-      "url": "https://jobs.ashbyhq.com/WRITER/c47f4fea-c97a-48cd-a121-aad079bd89db"
     },
     {
       "id": "ashby_188cc71b-a625-4022-94dc-7c43fa1a8b06",
@@ -1897,7 +1983,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-09T06:32:29.354Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -1919,7 +2005,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-06T06:34:25.520Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "product discovery",
@@ -1940,7 +2026,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-04T06:36:08.381Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -1962,7 +2048,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-04T06:36:07.877Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery"
@@ -1982,7 +2068,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-11-02T06:37:21.231Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "prototyping",
@@ -2004,7 +2090,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-31T20:55:32.891Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "api integration",
@@ -2027,7 +2113,7 @@
       "seniority": "staff|principal",
       "salary": null,
       "firstSeen": "2026-10-31T20:55:29.302Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery",
         "frontend coding",
@@ -2035,28 +2121,6 @@
         "product discovery"
       ],
       "url": "https://jobs.ashbyhq.com/uniti/1f2d6d5e-9c35-4399-bc27-5b1ac9dd05a3"
-    },
-    {
-      "id": "hud_efebb114-5ae0-4b19-b934-972e8fb8161f",
-      "title": "Product Engineer",
-      "company": "HUD",
-      "family": "Product Builder",
-      "location": "San Francisco, United States +2",
-      "regions": [
-        "us"
-      ],
-      "mode": "remote",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-10-31T20:55:28.920Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "production delivery",
-        "product discovery",
-        "interface design",
-        "frontend coding"
-      ],
-      "url": "https://jobs.ashbyhq.com/hud/efebb114-5ae0-4b19-b934-972e8fb8161f"
     },
     {
       "id": "collinear-ai_4d4af6b1-bfc7-4a28-9d86-5bab73e6e396",
@@ -2071,54 +2135,12 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-31T20:55:28.339Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "ai assisted building"
       ],
       "url": "https://jobs.ashbyhq.com/collinear-ai/4d4af6b1-bfc7-4a28-9d86-5bab73e6e396"
-    },
-    {
-      "id": "opengov_b3a64e77-a9e2-406f-a44c-0c1308eed3fd",
-      "title": "Product Engineer III",
-      "company": "OpenGov",
-      "family": "Product Builder",
-      "location": "Pune, India",
-      "regions": [
-        "other"
-      ],
-      "mode": "onsite",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-10-31T20:55:27.936Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "production delivery",
-        "product discovery",
-        "user research"
-      ],
-      "url": "https://jobs.ashbyhq.com/opengov/b3a64e77-a9e2-406f-a44c-0c1308eed3fd"
-    },
-    {
-      "id": "temper_51b1425e-2cb6-40d2-bf4b-f02e16b7fabb",
-      "title": "Founding Product Designer",
-      "company": "Temper",
-      "family": "Design Engineer",
-      "location": "San Francisco, CA, United States",
-      "regions": [
-        "us"
-      ],
-      "mode": "onsite",
-      "seniority": null,
-      "salary": null,
-      "firstSeen": "2026-10-31T20:55:23.344Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "interface design",
-        "frontend coding",
-        "production delivery"
-      ],
-      "url": "https://jobs.ashbyhq.com/temper/51b1425e-2cb6-40d2-bf4b-f02e16b7fabb"
     },
     {
       "id": "sageox_340462e2-2812-40ff-9138-39f4e1ecc135",
@@ -2133,7 +2155,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-31T20:55:21.371Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "production delivery",
@@ -2154,7 +2176,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-10-31T20:55:19.748Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "product discovery",
@@ -2177,7 +2199,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-10-31T20:55:18.763Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "design systems",
@@ -2199,7 +2221,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-28T06:50:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery"
@@ -2219,31 +2241,9 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-28T06:50:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [],
       "url": "https://jobs.ashbyhq.com/baseten/7428d7cc-36d7-4d02-b19a-bd558fba6751"
-    },
-    {
-      "id": "sambatv_a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1",
-      "title": "AI Product Engineer",
-      "company": "Samba",
-      "family": "Product Builder",
-      "location": "San Francisco, California, United States",
-      "regions": [
-        "us"
-      ],
-      "mode": "onsite",
-      "seniority": null,
-      "salary": "$150–200k / yr",
-      "firstSeen": "2026-10-28T06:50:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "workflow automation",
-        "api integration",
-        "ai assisted building",
-        "production delivery"
-      ],
-      "url": "https://jobs.lever.co/sambatv/a0a1f3cc-9b2e-4440-b5c1-45ea050cf0b1"
     },
     {
       "id": "modal_a5d0e0e2-8d15-491d-9169-64be23f62034",
@@ -2258,7 +2258,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-28T06:50:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "crm operations",
@@ -2279,7 +2279,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-28T06:40:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -2301,7 +2301,7 @@
       "seniority": null,
       "salary": "€135–200k / yr",
       "firstSeen": "2026-10-28T06:40:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -2323,7 +2323,7 @@
       "seniority": "senior",
       "salary": "€135–200k / yr",
       "firstSeen": "2026-10-28T06:40:00.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "production delivery",
@@ -2345,7 +2345,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "api integration",
@@ -2367,7 +2367,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "data enrichment",
         "crm operations",
@@ -2389,7 +2389,7 @@
       "seniority": null,
       "salary": "$140–180k / yr",
       "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "crm operations",
         "workflow automation",
@@ -2411,7 +2411,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "data enrichment",
         "workflow automation",
@@ -2419,28 +2419,6 @@
         "ai assisted building"
       ],
       "url": "https://jobs.lever.co/fireworkhq/fb9e00f9-d672-4e3b-98a9-b49189ab0b7e"
-    },
-    {
-      "id": "sambatv_1eb9e4ee-d524-4825-a3ed-d906e1533524",
-      "title": "AI GTM Engineer",
-      "company": "Samba TV",
-      "family": "GTM Engineer",
-      "location": "San Francisco, United States",
-      "regions": [
-        "us"
-      ],
-      "mode": "onsite",
-      "seniority": null,
-      "salary": "$175–215k / yr",
-      "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "ai assisted building",
-        "api integration",
-        "workflow automation",
-        "production delivery"
-      ],
-      "url": "https://jobs.lever.co/sambatv/1eb9e4ee-d524-4825-a3ed-d906e1533524"
     },
     {
       "id": "gorgias_7e0dd321-1276-49b1-b6ca-2b0950075132",
@@ -2455,7 +2433,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-25T13:02:26.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "ai assisted building",
         "workflow automation",
@@ -2476,57 +2454,13 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-10-25T07:23:23.306Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery",
         "ai assisted building"
       ],
       "url": "https://nordsecurity.com/careers/e28c220f-9695-4dd9-93ac-d2592e08385c/"
-    },
-    {
-      "id": "jetbrains_4988356101",
-      "title": "Founding GTM Engineering Lead (GrowthBricks)",
-      "company": "JetBrains",
-      "family": "GTM Engineer",
-      "location": "Amsterdam, Netherlands +5",
-      "regions": [
-        "europe"
-      ],
-      "mode": "hybrid",
-      "seniority": "lead",
-      "salary": null,
-      "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "workflow automation",
-        "api integration",
-        "data enrichment",
-        "ai assisted building"
-      ],
-      "url": "https://job-boards.eu.greenhouse.io/jetbrains/jobs/4988356101"
-    },
-    {
-      "id": "jetbrains_4977893101",
-      "title": "Founding Tech Lead (GrowthBricks)",
-      "company": "JetBrains",
-      "family": "Product Builder",
-      "location": "Amsterdam, Netherlands +5",
-      "regions": [
-        "europe"
-      ],
-      "mode": null,
-      "seniority": "lead",
-      "salary": null,
-      "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
-      "skills": [
-        "api integration",
-        "workflow automation",
-        "ai assisted building",
-        "production delivery"
-      ],
-      "url": "https://job-boards.eu.greenhouse.io/jetbrains/jobs/4977893101"
     },
     {
       "id": "granola_77cf40dd-0a11-4b23-ab9d-ff9d9d1e5f41",
@@ -2541,7 +2475,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -2563,7 +2497,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "frontend coding",
@@ -2584,7 +2518,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "frontend coding",
@@ -2606,7 +2540,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "api integration",
         "crm operations",
@@ -2627,7 +2561,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "frontend coding",
         "production delivery"
@@ -2647,7 +2581,7 @@
       "seniority": "middle/senior",
       "salary": "$72–126k / yr",
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "workflow automation",
         "ai assisted building"
@@ -2667,7 +2601,7 @@
       "seniority": "lead",
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "product discovery",
         "product analytics",
@@ -2689,7 +2623,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "prototyping",
@@ -2710,7 +2644,7 @@
       "seniority": null,
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "interface design",
         "prototyping",
@@ -2731,7 +2665,7 @@
       "seniority": "senior",
       "salary": null,
       "firstSeen": "2026-10-24T18:01:53.000Z",
-      "lastChecked": "2026-12-16T06:45:00.000Z",
+      "lastChecked": "2026-12-18T06:45:00.000Z",
       "skills": [
         "production delivery"
       ],
