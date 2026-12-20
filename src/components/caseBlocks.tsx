@@ -26,7 +26,7 @@ export function Media({
 }) {
   if (!src) return <Placeholder aspect={aspect} />;
   // key: a browser picks among <source> children only on first load, so a new src needs a new element
-  if (isVideo(src)) return <CaseVideo key={src} src={src} alt={alt} poster={poster} eager={loading === "eager"} />;
+  if (isVideo(src)) return <CaseVideo key={src} src={src} alt={alt} aspect={aspect} poster={poster} eager={loading === "eager"} />;
   return <img className="cs-image" src={assetUrl(src)} alt={alt || ""} loading={loading} />;
 }
 
@@ -45,11 +45,14 @@ const LOADING_POSTER = `data:image/svg+xml,${encodeURIComponent(
 function CaseVideo({
   src,
   alt,
+  aspect,
   poster,
   eager,
 }: {
   src: string;
   alt?: string;
+  /** set in the case data only when a landscape video is not 16:10, e.g. "2048 / 1536" */
+  aspect?: string;
   poster?: string;
   eager: boolean;
 }) {
@@ -59,6 +62,8 @@ function CaseVideo({
   const size = videoSize(src);
   // Safari sizes the box by the 16:10 poster, Chromium by the video; CSS sets a portrait one's ratio explicitly
   const portrait = size && size.height > size.width;
+  // Safari would keep a 4:3 video in the 16:10 poster box, so a non-16:10 aspect from the data is set inline
+  const ownRatio = !portrait && aspect && Math.abs(aspectValue(aspect) - 16 / 10) > 0.01 ? aspect : undefined;
   return (
     <video
       ref={ref}
@@ -66,7 +71,9 @@ function CaseVideo({
       style={
         portrait
           ? ({ "--media-ratio": `${size.width} / ${size.height}` } as CSSProperties)
-          : undefined
+          : ownRatio
+            ? { aspectRatio: ownRatio }
+            : undefined
       }
       {...size}
       {...lazyVideoProps(!eager)}
@@ -83,6 +90,11 @@ function CaseVideo({
       ))}
     </video>
   );
+}
+
+function aspectValue(aspect: string): number {
+  const [w, h] = aspect.split("/").map(Number);
+  return w / h;
 }
 
 function Placeholder({ aspect }: { aspect?: string }) {

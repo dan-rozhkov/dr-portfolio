@@ -308,6 +308,16 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "case",
+      text: "The payments report shows where the money went: total outflow against the previous 28 days, the share of each rail and every day's payments, by amount or count, in rupees or rubles.",
+    },
+    {
+      kind: "image",
+      src: "/images/sber-india-proto/caldera-payments-report.mp4",
+      alt: "The Caldera payments report on desktop: outflow by day split into RTGS, NEFT and rupee trade, the currency switched from rupees to rubles, and a day opened to show its payments by rail",
+      aspect: "2048 / 1536",
+    },
+    {
+      kind: "case",
       text: "Cash flow puts the rupee and ruble balances next to each other with a forecast a month ahead, so the team sees a gap before it happens and converts rubles when the rate suits.",
     },
     {
