@@ -44,7 +44,7 @@ I rebuilt each element at the reference's scale, measured its edges pixel by pix
 
 The glass already ships in my work. In the Caldera case, the payment sheet slides up as this glass over the account balance.
 
-![Caldera banking app: the glass payment sheet slides up over the INR balance, then the payment is signed](/images/sber-india-proto/caldera-payment-pair-v3.mp4 "full")
+![Caldera banking app: the glass payment sheet slides up over the INR balance, then the payment is signed](/images/sber-india-proto/caldera-payment-pair-v4.mp4 "full")
 
 ## Motion
 
