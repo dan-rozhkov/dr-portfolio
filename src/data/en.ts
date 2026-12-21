@@ -280,7 +280,7 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "image",
-      src: "/images/sber-india-proto/caldera-agent-chat-v3.mp4",
+      src: "/images/sber-india-proto/caldera-agent-chat-v4.mp4",
       alt: "Two tiles: a silver phone turns from its cameras to the screen, where the Caldera AI voice agent answers a question about deposit insurance in India, and the Caldera AI app icon on orange",
       aspect: "1920 / 1200",
     },
