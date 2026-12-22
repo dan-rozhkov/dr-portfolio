@@ -10,6 +10,15 @@ const SHORT_DATE = new Intl.DateTimeFormat("en-GB", {
   timeZone: "UTC",
 });
 
+/**
+ * "21 Dec, 06:45" in UTC. Date and time are joined by hand: in one Intl format Safari
+ * writes "21 Dec at 06:45", which differs from the prerendered page and breaks hydration.
+ */
+export function checkTime(iso: string): string {
+  const d = new Date(iso);
+  return `${SHORT_DATE.format(d)}, ${d.toISOString().slice(11, 16)}`;
+}
+
 export const MODE_LABEL: Record<NonNullable<Job["mode"]>, string> = {
   remote: "Remote",
   hybrid: "Hybrid",

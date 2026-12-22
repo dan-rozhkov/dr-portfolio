@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import data from "../data/jobs.json";
-import { filterJobs, isStale, MODE_LABEL, REGION_LABEL } from "./filter";
+import { filterJobs, checkTime, isStale, MODE_LABEL, REGION_LABEL } from "./filter";
 import JobCard from "./JobCard";
 import type { Job, JobFamily, JobRegion, JobsData } from "./types";
 
@@ -18,15 +18,6 @@ const REGIONS = (Object.keys(REGION_LABEL) as JobRegion[]).map((value) => ({
   label: REGION_LABEL[value],
 }));
 const REGION_COUNT = Object.fromEntries(REGIONS.map((r) => [r.value, jobs.filter((j) => j.regions.includes(r.value)).length]));
-
-const CHECK_FORMAT = new Intl.DateTimeFormat("en-GB", {
-  day: "numeric",
-  month: "short",
-  hour: "2-digit",
-  minute: "2-digit",
-  hourCycle: "h23",
-  timeZone: "UTC",
-});
 
 export default function JobsPage() {
   const [family, setFamily] = useState<JobFamily | null>(null);
@@ -97,7 +88,7 @@ export default function JobsPage() {
               </li>
             ))}
           </ul>
-          <span className="jobs-muted">Last check {CHECK_FORMAT.format(new Date(lastCheck))} UTC</span>
+          <span className="jobs-muted">Last check {checkTime(lastCheck)} UTC</span>
           {stale && <p className="jobs-stale">Data may be out of date.</p>}
         </aside>
         <div className="jobs-list">

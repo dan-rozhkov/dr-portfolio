@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { filterJobs, isNew, isStale, sinceLabel } from "./filter";
+import { checkTime, filterJobs, isNew, isStale, sinceLabel } from "./filter";
 import type { Job } from "./types";
 
 const mk = (id: string, family: Job["family"], mode: Job["mode"], firstSeen = "2026-10-24T00:00:00Z", regions: Job["regions"] = ["other"]): Job => ({
@@ -64,5 +64,12 @@ describe("isNew", () => {
 describe("sinceLabel", () => {
   it("shows the first-seen date", () => {
     expect(sinceLabel(mk("x", "GTM Engineer", null, "2026-10-20T00:00:00Z"))).toBe("Since 20 Oct");
+  });
+});
+
+describe("checkTime", () => {
+  it("is UTC, 24-hour and joined by a comma", () => {
+    expect(checkTime("2026-12-21T06:45:10Z")).toBe("21 Dec, 06:45");
+    expect(checkTime("2026-12-21T01:05:00+03:00")).toBe("20 Dec, 22:05");
   });
 });
