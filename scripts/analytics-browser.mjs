@@ -1,10 +1,12 @@
 // Run after npm run build, with wrangler dev --local --port 8798 running.
 // Analytics requests are inspected and acknowledged locally. This script never sends them to PostHog.
 import assert from "node:assert/strict";
-import { chromium } from "playwright";
+import { chromium, webkit } from "playwright";
 
 const local = process.env.ANALYTICS_TEST_ORIGIN || "http://localhost:8798";
-const browser = await chromium.launch({ headless: true });
+// WebKit too: it sends "Origin: null" where Chromium sends the real origin, and the Worker rejects that.
+const engine = process.argv[2] === "webkit" ? webkit : chromium;
+const browser = await engine.launch({ headless: true });
 try {
   for (const viewport of [
     { width: 1440, height: 1000 },
@@ -34,7 +36,9 @@ try {
         assert.equal(request.method(), "POST");
         const headers = await request.allHeaders();
         assert.equal(headers.cookie, undefined);
-        assert.equal(headers.referer, undefined);
+        assert.equal(headers.origin, "https://drozhkov.com");
+        // The origin alone: no path, no query.
+        assert.equal(headers.referer, "https://drozhkov.com/");
         assert.equal(url.search, "");
         const payload = request.postDataJSON();
         assert.deepEqual(
@@ -120,6 +124,7 @@ try {
     await page.screenshot({ path: `/tmp/dr-privacy-${viewport.width}.png`, fullPage: true });
     console.log(
       JSON.stringify({
+        engine: engine.name(),
         viewport,
         inspectedEvents: events.length,
         banner: "absent",

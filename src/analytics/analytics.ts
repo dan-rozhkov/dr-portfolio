@@ -25,7 +25,9 @@ function capture(event: AggregateEvent): void {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
       credentials: "omit",
-      referrerPolicy: "no-referrer",
+      // Only the site origin, never the page. "no-referrer" makes Safari send "Origin: null",
+      // which the Worker rejects.
+      referrerPolicy: "strict-origin",
       mode: "same-origin",
       redirect: "error",
       keepalive: true,

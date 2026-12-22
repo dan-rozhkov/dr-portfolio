@@ -47,7 +47,7 @@ describe("identifier-free browser collection", () => {
         "/api/aggregate",
         expect.objectContaining({
           credentials: "omit",
-          referrerPolicy: "no-referrer",
+          referrerPolicy: "strict-origin",
           redirect: "error",
           mode: "same-origin",
           keepalive: true,

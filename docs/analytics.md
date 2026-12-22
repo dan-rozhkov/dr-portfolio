@@ -103,14 +103,15 @@ Repeat local runtime check without deployment:
 npm run build
 WRANGLER_REGISTRY_PATH=/tmp/dr-portfolio-worker-registry WRANGLER_LOG_PATH=/tmp/dr-portfolio-wrangler.log npx wrangler dev --local --port 8798
 node scripts/analytics-browser.mjs
+node scripts/analytics-browser.mjs webkit
 ```
 
 Restart Wrangler after rebuilding: its asset watcher can reach the platform limit
 and retain an outdated asset manifest during local development.
 
 The browser script checks desktop/mobile rendering, six routes, banner absence,
-Privacy links/page, legacy storage removal, analytics payloads, missing Cookie/Referer
-on event requests, and absence of third-party analytics requests. Existing Fontshare stylesheet requests
+Privacy links/page, legacy storage removal, analytics payloads, a missing Cookie and an
+origin-only Referer on event requests, and absence of third-party analytics requests. Existing Fontshare stylesheet requests
 are detected separately and mocked locally. The existing font setup is unchanged and
 its infrastructure processing is disclosed on the Privacy page. It intercepts events
 locally and does not send browser-test traffic to PostHog.
