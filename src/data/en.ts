@@ -626,8 +626,8 @@ const caseSections: Record<string, CaseSection[]> = {
     },
     {
       kind: "image",
-      src: "/images/air/air-overview.webp",
-      alt: "Air project overview for shop-api: 25 tasks by status, today's steps on a timeline, a merge of PR #312 waiting for approval with its checks, agent hours split between Claude, Codex and Junie, and pull requests opened and merged per day",
+      src: "/images/air/air-overview.mp4",
+      alt: "Air project overview for shop-api, close up at an angle: agent hours per day rise as columns split between Claude, Codex and Junie, today's steps fill a timeline up to 3:10 PM, and you approve merging PR #312 into main. Merged pull requests go from 9 to 10, and the camera pulls back to the whole window with tasks, asks and charts",
       aspect: "1920 / 1200",
     },
     {
