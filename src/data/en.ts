@@ -627,7 +627,7 @@ const caseSections: Record<string, CaseSection[]> = {
     {
       kind: "image",
       src: "/images/air/air-overview.webp",
-      alt: "Air project overview for shop-api: 23 tasks by status, today's steps on a timeline, a merge of PR #312 waiting for approval with its checks, agent hours split between Claude, Codex and Junie, and pull requests opened and merged per day",
+      alt: "Air project overview for shop-api: 25 tasks by status, today's steps on a timeline, a merge of PR #312 waiting for approval with its checks, agent hours split between Claude, Codex and Junie, and pull requests opened and merged per day",
       aspect: "1920 / 1200",
     },
     {
@@ -663,7 +663,7 @@ const caseSections: Record<string, CaseSection[]> = {
       title: "Permissions in the flow",
       text: "Each task is a chat with the agent's work in it: the files it changed, the tests it ran, the build log. When Claude wants to run a command, it asks right there: allow once, allow Gradle tasks for this task, or deny. Once allowed, the command runs and the turn ends with the changed files ready for review.",
       src: "/images/air/air-chat.mp4",
-      alt: "Air agent chat for Fix discount rounding: after a passing Gradle test run, Claude asks to run ./gradlew detekt. You pick Always allow Gradle tasks in this task, the request folds into one line, detekt runs, and Claude reports the fix done with five changed files and a Review Code link",
+      alt: "Air agent chat for Fix discount rounding: after a passing Gradle test run, Claude asks to run ./gradlew detekt. You pick Always allow Gradle tasks in this task, the request folds into one line, detekt runs, and Claude reports the fix done with five changed files and a Review code link",
       aspect: "1920 / 1200",
     },
     {
@@ -672,7 +672,7 @@ const caseSections: Record<string, CaseSection[]> = {
       title: "Agents and people on one timeline",
       text: "Every step of a task sits on one time scale, from reading the tests to the review. Agent steps and human steps share the line, so it's clear who holds the task right now and what starts next.",
       src: "/images/air/air-schedule.webp",
-      alt: "Air task timeline, close up: today's steps from drafting the delay emails to rotating the payments API keys, with agents' and people's steps on one time scale",
+      alt: "Air task timeline, close up: today's 13 steps from reading the cart tests to rotating the payments API keys, with agents' and people's steps on one time scale and a line at 3:10 PM",
       aspect: "1920 / 1200",
     },
     {
